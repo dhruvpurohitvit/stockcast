@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stockcast</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23a4622f' d='M1 9h4v6H1z'/%3E%3Cpath fill='%238695a0' d='M6 5h4v10H6z'/%3E%3Cpath fill='%23b98a1c' d='M11 1h4v14h-4z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Stockcast</h1>
+    <p>Turns messy sales files into a forecast and an order amount.</p>
+  </div>
+  <div class="pick">
+    <label for="dataset">Dataset</label>
+    <div class="row"><select id="dataset"></select><button id="add" class="live-only">Add your files</button></div>
+  </div>
+</header>
+<p id="about"></p>
+
+<nav class="tabs" role="tablist" aria-label="Views">
+  <button role="tab" id="tab-flow" aria-controls="flow">Pipeline</button>
+  <button role="tab" id="tab-market" aria-controls="market">Forecast</button>
+  <button role="tab" id="tab-plan" aria-controls="plan">Order planner</button>
+  <button role="tab" id="tab-ask" aria-controls="ask">Explore</button>
+</nav>
+
+<main>
+  <section id="flow" role="tabpanel" aria-labelledby="tab-flow">
+    <div class="stage">
+      <div class="view" id="flow-view"><canvas aria-label="3D view of the pipeline"></canvas><div class="labels" aria-hidden="true"></div></div>
+      <div class="controls">
+        <button id="play" class="primary">Run the pipeline</button>
+        <button class="dimension" data-for="flow" aria-pressed="false">Show in 2D</button>
+        <span class="hint">Drag to turn. Select a step to see its data.</span>
+      </div>
+      <ol id="steps" aria-label="Pipeline steps"></ol>
+      <h2 class="log-title">Backend log <span id="log-state"></span></h2>
+      <div id="log" role="log" tabindex="0" aria-label="Backend log"></div>
+    </div>
+    <aside id="detail" aria-live="polite"></aside>
+  </section>
+
+  <section id="market" role="tabpanel" aria-labelledby="tab-market" hidden>
+    <div class="stage">
+      <label for="series">Market</label>
+      <select id="series"></select>
+      <div class="view" id="market-view"><canvas aria-label="3D view of monthly demand"></canvas><div class="labels" aria-hidden="true"></div><div class="tip" hidden></div></div>
+      <svg id="chart" viewBox="0 0 860 400" role="img" aria-label="History and forecast" hidden></svg>
+      <div class="controls">
+        <button class="dimension" data-for="market" aria-pressed="false">Show in 2D</button>
+        <span class="key"><i class="actual"></i>Actual</span><span class="key"><i class="future"></i>Forecast</span>
+      </div>
+    </div>
+    <aside>
+      <h2 id="market-title"></h2>
+      <dl id="market-facts"></dl>
+      <h3>How good is the forecast?</h3>
+      <p id="quality"></p>
+      <h3>Largest expected changes</h3>
+      <p class="small" id="outlook-note"></p>
+      <div class="scroll"><table id="outlook"><thead><tr><th>Market</th><th>Change</th><th>%</th></tr></thead><tbody></tbody></table></div>
+    </aside>
+  </section>
+
+  <section id="plan" role="tabpanel" aria-labelledby="tab-plan" hidden>
+    <div class="stage">
+      <form id="plan-form" class="panel">
+        <div class="wide"><label for="plan-series">Market</label><select id="plan-series"></select></div>
+        <div><label for="share">Your share of the market, %</label><input id="share" type="number" min="0.01" max="100" step="0.01" value="100" required></div>
+        <div><label for="short">Cost of being 1 short</label><input id="short" type="number" min="0.01" step="0.01" value="3" required></div>
+        <div><label for="over">Cost of being 1 over</label><input id="over" type="number" min="0.01" step="0.01" value="1" required></div>
+      </form>
+      <p id="plan-answer" aria-live="polite"></p>
+      <div class="scroll"><table id="plan-table"><thead><tr><th>Month</th><th>Expected</th><th>Commit</th><th>Buffer</th></tr></thead><tbody></tbody></table></div>
+    </div>
+    <aside>
+      <h2>Why not order the forecast?</h2>
+      <p>Being short and being over rarely cost the same. When running out costs more, the cheapest plan carries extra stock.</p>
+      <p>The buffer comes from the model's own past errors, so it is larger for months that are harder to predict.</p>
+      <h3>Stock cost in the test</h3>
+      <p class="small" id="savings-note"></p>
+      <div class="scroll"><table id="savings"><thead><tr><th>Short : over</th><th>Saving</th></tr></thead><tbody></tbody></table></div>
+    </aside>
+  </section>
+
+  <section id="ask" role="tabpanel" aria-labelledby="tab-ask" hidden>
+    <div class="stage">
+      <form id="ask-form" class="panel">
+        <div><label for="group">Group by</label><select id="group"></select></div>
+        <div><label for="then">Then by</label><select id="then"></select></div>
+        <div><label for="measure">Show</label><select id="measure"></select></div>
+        <div><label for="only-region">Region</label><select id="only-region"></select></div>
+        <div><label for="only-category">Category</label><select id="only-category"></select></div>
+        <div class="years"><span><label for="from">From year</label><input id="from" type="number" step="1"></span><span><label for="to">To year</label><input id="to" type="number" step="1"></span></div>
+      </form>
+      <p id="ask-note" class="small" aria-live="polite"></p>
+      <div class="scroll"><table id="answer"><thead></thead><tbody></tbody></table></div>
+    </div>
+    <aside>
+      <h2>The query behind it</h2>
+      <p id="sql-note"></p>
+      <pre id="sql"></pre>
+    </aside>
+  </section>
+</main>
+
+<dialog id="upload" aria-labelledby="upload-title">
+  <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+  <h2 id="upload-title">Add your files</h2>
+  <p>Excel, CSV, text, JSON, PDF or a photo of a table. Each file needs a date, an amount and a place or product. You need at least 6 full years of history in total.</p>
+  <div class="two"><div><label for="new-name">Name</label><input id="new-name" maxlength="60" placeholder="My shop"></div>
+  <div><label for="new-unit">What is counted?</label><input id="new-unit" maxlength="20" placeholder="units"></div></div>
+  <label for="files">Files</label>
+  <input id="files" type="file" multiple accept=".csv,.tsv,.txt,.json,.jsonl,.xlsx,.pdf,.png,.jpg,.jpeg">
+  <div id="upload-result" aria-live="polite"></div>
+  <button id="upload-go" class="primary">Check files</button>
+</dialog>
+
+<footer id="footer"></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

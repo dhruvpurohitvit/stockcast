@@ -1,0 +1,1301 @@
+﻿Order Date,City,Product,Sales
+26/03/2020,Mumbai,Snacks,₹227
+10/03/2019,Nagpur,Snacks,₹44
+28/04/2019,PUNE,Cooking oil,₹76
+25/12/2019,Nashik,Cooking oil,₹55
+15/01/2019,Nashik,Snacks,₹53
+23/10/2019,Nashik,Rice,₹167
+12/01/2020,Pune,Cooking oil,₹15
+24/03/2021,NASHIK,Cooking oil,₹132
+16/02/2021,Pune,Snacks,₹178
+31/03/2019, Mumbai ,Cooking oil,₹142
+15/05/2019,Pune,Cooking oil,₹154
+07/04/2021,Nashik,Cooking oil,₹120
+17/01/2020,Mumbai,Snacks,₹11
+24/08/2019,Pune,Snacks,₹73
+14/03/2019,Mumbai,Rice,₹15
+11/03/2021,Pune,Cooking oil,₹45
+02/10/2020, Pune ,Rice,₹105
+08/04/2020,Mumbai,Snacks,₹40
+14/12/2021,Pune,Rice,₹88
+18/11/2021, Nagpur ,Rice,₹217
+18/05/2021,Nagpur,Cooking oil,₹44
+04/05/2021,pune,Snacks,₹65
+01/06/2019,Nashik,Cooking oil,₹46
+01/10/2019, Pune ,Snacks,₹81
+11/10/2020,Nagpur,Rice,₹105
+14/06/2021, Mumbai ,Rice,₹612
+01/10/2020,MUMBAI,Rice,₹70
+22/06/2021,Pune,Cooking oil,₹31
+23/11/2020,Nagpur,Snacks,₹21
+25/04/2020,Pune,Snacks,₹86
+20/11/2019,Pune,Snacks,₹75
+18/05/2021,Pune,Rice,₹199
+06/04/2021,Nashik,Rice,₹11
+21/10/2021,nagpur,Snacks,₹37
+25/10/2021,Mumbai,Snacks,₹355
+10/12/2019,Nagpur,Snacks,₹72
+20/01/2019,Mumbai,Rice,₹202
+10/08/2021,Pune,Cooking oil,₹18
+27/03/2021,Nagpur,Rice,₹45
+12/07/2019,Nagpur,Snacks,₹3
+15/05/2019,Pune,Snacks,₹7
+22/02/2019,Pune,Cooking oil,₹270
+04/08/2020,NAGPUR,Cooking oil,₹76
+30/08/2019,Nagpur,Rice,₹61
+25/11/2021,Nashik,Rice,₹242
+30/06/2020,mumbai,Snacks,₹74
+20/10/2021,Nashik,Snacks,₹101
+29/05/2020,Mumbai,Cooking oil,₹32
+19/11/2019,Pune,Snacks,₹114
+18/08/2019, Pune ,Snacks,₹2
+27/01/2021,Pune,Snacks,₹128
+02/06/2021,Nagpur,Rice,₹82
+04/04/2019,Nagpur,Snacks,₹84
+19/09/2021,Nagpur,Cooking oil,₹150
+18/11/2019,Nagpur,Snacks,₹26
+07/04/2019,nashik,Cooking oil,₹20
+21/11/2020,Nashik,Cooking oil,₹160
+06/08/2019,Pune,Cooking oil,₹128
+16/01/2021,Nagpur,Snacks,₹50
+23/08/2020,PUNE,Rice,₹315
+17/02/2020,Pune,Cooking oil,₹26
+31/05/2019,Nashik,Cooking oil,₹81
+20/07/2019,Pune,Rice,₹320
+20/05/2020,Pune,Snacks,₹73
+24/09/2021,Pune,Snacks,₹31
+09/09/2019,Mumbai,Cooking oil,₹43
+24/12/2021,Nagpur,Snacks,₹56
+16/06/2020,Pune,Cooking oil,₹122
+09/02/2020,Nashik,Snacks,₹5
+17/07/2021,Pune,Cooking oil,₹230
+05/12/2019,Mumbai,Rice,₹36
+28/10/2019,Mumbai,Rice,₹178
+14/03/2019,Pune,Rice,₹168
+17/10/2021,Pune,Snacks,₹85
+04/02/2021, Nashik ,Snacks,₹6
+04/01/2019,nagpur,Snacks,₹42
+19/02/2020,Mumbai,Cooking oil,₹338
+07/06/2020,Nashik,Cooking oil,₹63
+30/06/2019,Mumbai,Snacks,₹77
+27/08/2021,Nagpur,Rice,₹201
+03/02/2019,Mumbai,Rice,₹421
+09/02/2021,nagpur,Rice,₹158
+04/11/2020,NAGPUR,Rice,₹195
+21/03/2020,Nashik,Snacks,₹19
+05/04/2021,Nagpur,Snacks,₹11
+12/06/2019,Nagpur,Snacks,₹38
+08/04/2020,Mumbai,Snacks,₹310
+22/06/2021,Nagpur,Rice,₹168
+27/09/2021,Nagpur,Rice,₹105
+13/05/2021, Pune ,Cooking oil,₹8
+09/12/2021,Mumbai,Rice,₹854
+27/04/2021,Nashik,Snacks,₹6
+02/03/2021, Pune ,Cooking oil,₹191
+04/01/2019,Nagpur,Rice,₹59
+25/12/2020,Nagpur,Snacks,₹12
+18/06/2021,pune,Snacks,₹80
+04/03/2019, Mumbai ,Cooking oil,₹179
+23/03/2019,Nagpur,Rice,₹103
+07/05/2019,Pune,Snacks,₹161
+02/01/2021,Mumbai,Cooking oil,₹68
+05/01/2019,Mumbai,Snacks,₹15
+22/01/2020,Nagpur,Cooking oil,₹119
+31/03/2019,Nagpur,Cooking oil,₹135
+25/11/2019,Pune,Cooking oil,₹107
+16/06/2021,Nashik,Rice,₹15
+05/08/2021,Nashik,Snacks,₹24
+14/09/2021,NAGPUR,Snacks,₹65
+25/05/2020,Nagpur,Rice,₹131
+03/03/2021,Nagpur,Rice,₹102
+29/06/2019, Pune ,Cooking oil,₹2
+14/03/2020,Pune,Cooking oil,₹59
+05/01/2019,Nashik,Snacks,₹28
+10/10/2020,NAGPUR,Rice,₹175
+15/08/2019,Mumbai,Snacks,₹150
+22/01/2019,NASHIK,Rice,₹29
+25/08/2021,Mumbai,Cooking oil,₹175
+05/10/2019,Pune,Cooking oil,₹78
+11/01/2019,Pune,Rice,₹1
+20/11/2019,Pune,Rice,₹289
+23/06/2020,mumbai,Rice,₹147
+15/01/2020,Mumbai,Cooking oil,₹100
+22/09/2020,Nagpur,Rice,₹23
+12/09/2020, Pune ,Rice,₹40
+27/01/2019,Mumbai,Snacks,₹91
+12/01/2020,Nashik,Cooking oil,₹111
+02/02/2020,Nagpur,Rice,₹255
+11/12/2021,Pune,Snacks,₹70
+16/04/2020,nashik,Cooking oil,₹26
+27/01/2020,Mumbai,Cooking oil,₹391
+23/06/2021,Pune,Snacks,₹97
+02/04/2020,Nashik,Snacks,₹52
+05/11/2019, Nashik ,Snacks,₹67
+24/09/2020,Mumbai,Cooking oil,₹531
+27/12/2020,pune,Rice,₹16
+09/04/2021,nagpur,Rice,₹25
+21/03/2021,Mumbai,Snacks,₹137
+01/04/2021, Pune ,Rice,₹345
+31/01/2021,Nagpur,Snacks,₹59
+02/07/2020,MUMBAI,Rice,₹12
+18/09/2019,Mumbai,Cooking oil,₹149
+14/03/2021,Pune,Rice,₹156
+15/05/2020,Nagpur,Rice,₹113
+31/12/2021,Pune,Snacks,₹164
+28/03/2021,Nagpur,Snacks,₹66
+09/05/2019,mumbai,Snacks,₹157
+23/09/2019,Nagpur,Cooking oil,₹31
+22/05/2020,PUNE,Rice,₹29
+12/06/2021,Nagpur,Snacks,₹41
+13/08/2021, Nagpur ,Cooking oil,₹138
+10/10/2021,Pune,Snacks,₹182
+04/11/2020,Nagpur,Snacks,₹50
+19/07/2020,mumbai,Cooking oil,₹436
+29/05/2020,Pune,Cooking oil,₹68
+06/01/2020, Nashik ,Snacks,₹49
+01/08/2021, Mumbai ,Snacks,₹295
+24/04/2020,mumbai,Snacks,₹11
+18/07/2019,Nagpur,Cooking oil,₹111
+07/10/2021,Mumbai,Rice,₹510
+22/03/2020,Pune,Rice,₹357
+10/03/2021,Pune,Cooking oil,₹170
+06/08/2019, Mumbai ,Snacks,₹87
+16/09/2019,Nagpur,Snacks,₹27
+19/08/2021,Nagpur,Snacks,₹47
+20/01/2021,Nagpur,Cooking oil,₹22
+22/07/2019,Nashik,Cooking oil,₹48
+07/03/2020,Mumbai,Cooking oil,₹245
+12/03/2021,Nashik,Rice,₹83
+25/09/2021,Nagpur,Rice,₹77
+17/03/2020, Nashik ,Rice,₹44
+13/03/2020,nashik,Cooking oil,₹26
+30/04/2020,Mumbai,Cooking oil,₹123
+14/10/2019,Nagpur,Rice,₹155
+02/09/2021,Pune,Rice,₹42
+15/01/2021,Pune,Rice,₹17
+24/02/2021,MUMBAI,Snacks,₹86
+14/12/2019,Pune,Cooking oil,₹51
+31/12/2020,Mumbai,Snacks,₹66
+14/04/2020,Mumbai,Cooking oil,₹440
+25/10/2020,Mumbai,Snacks,₹354
+16/06/2020,Nashik,Snacks,₹17
+03/07/2021,Nagpur,Cooking oil,₹155
+01/06/2021,Nashik,Rice,₹74
+14/08/2020,Pune,Rice,₹117
+23/02/2020,Nashik,Rice,₹46
+19/07/2020, Mumbai ,Rice,₹397
+30/09/2021,Mumbai,Cooking oil,₹27
+12/01/2019,Nashik,Cooking oil,₹147
+15/11/2021,Mumbai,Rice,₹204
+09/04/2021,Nagpur,Rice,₹207
+19/09/2021, Mumbai ,Rice,₹51
+25/01/2021,Mumbai,Snacks,₹150
+08/01/2021,NAGPUR,Rice,₹18
+04/03/2021, Mumbai ,Snacks,₹147
+07/04/2020,Pune,Cooking oil,₹256
+30/11/2020,Pune,Cooking oil,₹100
+26/07/2020,mumbai,Cooking oil,₹9
+03/10/2021, Nagpur ,Cooking oil,₹16
+10/05/2021,Pune,Rice,₹89
+23/02/2021,Nashik,Cooking oil,₹44
+25/03/2020,Pune,Cooking oil,₹243
+18/04/2020,Nagpur,Snacks,₹9
+01/11/2020,Nashik,Cooking oil,₹5
+17/05/2020,MUMBAI,Snacks,₹181
+20/11/2021,Pune,Rice,₹105
+05/03/2021,Pune,Rice,₹15
+28/08/2020,Mumbai,Rice,₹716
+08/10/2020,Mumbai,Rice,₹391
+20/03/2019, Pune ,Cooking oil,₹80
+14/01/2019,Pune,Snacks,₹16
+18/01/2020,pune,Cooking oil,₹101
+30/08/2020, Nashik ,Rice,₹77
+01/12/2019,Nashik,Rice,₹81
+31/05/2019,nagpur,Snacks,₹62
+14/10/2020,PUNE,Cooking oil,₹105
+29/01/2019,NAGPUR,Cooking oil,₹25
+26/04/2020,PUNE,Rice,₹15
+23/03/2019,NASHIK,Rice,₹88
+15/01/2021,pune,Cooking oil,₹48
+06/02/2020, Pune ,Cooking oil,₹188
+25/01/2019, Nashik ,Rice,₹161
+27/11/2019,Mumbai,Cooking oil,₹20
+28/12/2019,nashik,Rice,₹78
+30/08/2020,Nagpur,Rice,₹21
+12/03/2021,Nashik,Snacks,₹66
+27/07/2020,Pune,Cooking oil,₹275
+06/06/2021,Mumbai,Cooking oil,₹21
+22/12/2021,Mumbai,Cooking oil,₹195
+06/02/2019,Nagpur,Cooking oil,₹94
+18/01/2020,Nagpur,Snacks,₹38
+27/02/2019,Pune,Rice,₹59
+20/01/2020,Nashik,Rice,₹58
+27/05/2019,Pune,Cooking oil,₹43
+31/08/2021,Pune,Rice,₹63
+25/11/2021,Pune,Cooking oil,₹281
+28/04/2020,Pune,Rice,₹119
+05/12/2019,Pune,Snacks,₹117
+24/04/2019,Mumbai,Snacks,₹9
+23/07/2019,Mumbai,Rice,₹550
+11/07/2020,mumbai,Snacks,₹17
+11/07/2021,Pune,Cooking oil,₹103
+17/06/2021,Nagpur,Cooking oil,₹108
+01/10/2019,nashik,Cooking oil,₹32
+18/06/2019,pune,Snacks,₹17
+06/08/2019,NAGPUR,Cooking oil,₹36
+24/05/2019, Nashik ,Cooking oil,₹2
+26/06/2019,Nashik,Snacks,₹45
+09/07/2019,Mumbai,Cooking oil,₹284
+27/04/2021,Pune,Cooking oil,₹43
+25/04/2019,Pune,Snacks,₹111
+06/12/2021,Nagpur,Rice,₹142
+28/06/2020,Mumbai,Snacks,₹211
+25/09/2020,mumbai,Rice,₹672
+08/02/2020,Nagpur,Snacks,₹29
+04/09/2019,Mumbai,Snacks,₹213
+06/10/2020,Nashik,Rice,₹55
+05/09/2020,Pune,Cooking oil,₹123
+18/08/2019,Mumbai,Rice,₹97
+22/07/2021,Pune,Rice,₹153
+17/06/2020,Nashik,Cooking oil,₹70
+19/08/2021,Nagpur,Rice,₹56
+20/08/2020,Nagpur,Cooking oil,₹53
+18/02/2020,Mumbai,Cooking oil,₹49
+07/02/2021,Nagpur,Cooking oil,₹76
+25/08/2019,Nashik,Rice,₹43
+29/01/2021,Pune,Rice,₹224
+02/07/2019,Nashik,Rice,₹5
+23/12/2020,Nagpur,Rice,₹47
+05/05/2021,Nagpur,Snacks,₹66
+17/10/2020,Nashik,Snacks,₹53
+13/06/2019,Mumbai,Cooking oil,₹287
+23/02/2020,Mumbai,Snacks,₹67
+18/05/2020,Mumbai,Snacks,₹179
+28/04/2019,Nashik,Cooking oil,₹39
+28/05/2021,Nagpur,Snacks,₹57
+14/11/2020,Mumbai,Snacks,₹80
+06/12/2020,nagpur,Rice,₹131
+09/12/2020,mumbai,Rice,₹269
+30/04/2020,Nagpur,Cooking oil,₹58
+30/03/2019,Pune,Cooking oil,₹163
+01/01/2021,NASHIK,Snacks,₹79
+16/11/2019,Mumbai,Snacks,₹210
+13/02/2021,Mumbai,Cooking oil,₹591
+03/05/2021,Nashik,Cooking oil,₹103
+13/10/2019,Pune,Rice,₹9
+23/06/2019,Nagpur,Snacks,₹34
+20/12/2020,Nashik,Cooking oil,₹121
+18/05/2020,Mumbai,Rice,₹96
+08/05/2019,Nashik,Snacks,₹36
+15/01/2021,Pune,Snacks,₹85
+26/07/2021,Mumbai,Snacks,₹9
+13/07/2019,nashik,Cooking oil,₹76
+25/07/2019,Pune,Snacks,₹9
+21/10/2019,Nashik,Snacks,₹111
+26/06/2019,Pune,Rice,₹102
+15/07/2021, Nashik ,Rice,₹51
+14/01/2019,Pune,Cooking oil,₹13
+02/07/2020,Nashik,Rice,₹9
+11/08/2020,Mumbai,Snacks,₹17
+26/06/2019,MUMBAI,Rice,₹419
+11/12/2021,Nagpur,Cooking oil,₹137
+29/05/2021,NASHIK,Snacks,₹27
+02/09/2019, Mumbai ,Rice,₹16
+09/02/2020,nagpur,Rice,₹7
+30/01/2020,NAGPUR,Rice,₹70
+23/03/2020,Nashik,Rice,₹80
+02/12/2021,Nagpur,Rice,₹22
+04/07/2020,Mumbai,Snacks,₹62
+14/05/2020,Pune,Snacks,₹39
+05/12/2019,Mumbai,Snacks,₹96
+04/07/2020,Nashik,Cooking oil,₹110
+24/02/2019,NASHIK,Snacks,₹4
+31/03/2021,Nagpur,Cooking oil,₹42
+24/04/2021,Mumbai,Cooking oil,₹168
+09/08/2020,Nashik,Cooking oil,₹27
+12/01/2020,Nagpur,Snacks,₹54
+19/12/2021,Mumbai,Cooking oil,₹154
+04/10/2019,Nagpur,Cooking oil,₹24
+22/11/2019, Nagpur ,Rice,₹41
+07/08/2021,Nagpur,Cooking oil,₹65
+21/06/2019,Mumbai,Cooking oil,₹8
+04/11/2020,NASHIK,Rice,₹79
+31/05/2019,MUMBAI,Snacks,₹21
+10/11/2019,Mumbai,Rice,₹350
+19/04/2021,Pune,Rice,₹16
+21/04/2020, Mumbai ,Rice,₹211
+07/08/2020,Nagpur,Rice,₹74
+11/09/2020,MUMBAI,Snacks,₹46
+07/02/2019,PUNE,Rice,₹207
+26/06/2020,Pune,Rice,₹69
+09/07/2021,Mumbai,Cooking oil,₹129
+13/03/2020,nashik,Snacks,₹20
+06/05/2020,Nagpur,Cooking oil,₹75
+13/07/2021,Mumbai,Rice,₹75
+14/07/2019,Pune,Cooking oil,₹161
+24/04/2021,nashik,Cooking oil,₹14
+15/11/2019,Pune,Cooking oil,₹188
+08/08/2019,Nashik,Snacks,₹6
+12/03/2019,Mumbai,Snacks,₹39
+23/01/2020,Mumbai,Rice,₹209
+22/07/2021,Nagpur,Rice,₹16
+26/06/2020,Pune,Snacks,₹40
+29/07/2020,Nashik,Snacks,₹35
+15/02/2020,Nagpur,Rice,₹28
+27/07/2020,pune,Cooking oil,₹7
+26/11/2019,Nashik,Cooking oil,₹22
+28/12/2020, Pune ,Snacks,₹133
+09/09/2020,Mumbai,Snacks,₹137
+11/02/2020,Pune,Snacks,₹11
+14/09/2020,Pune,Cooking oil,₹172
+17/08/2019,nagpur,Rice,₹20
+31/12/2020,mumbai,Snacks,₹126
+12/08/2019, Nagpur ,Rice,₹181
+17/11/2019,Nagpur,Cooking oil,₹125
+28/09/2021,Pune,Snacks,₹131
+12/10/2021,Nagpur,Snacks,₹17
+31/07/2020,Nashik,Cooking oil,₹38
+30/12/2021,Mumbai,Rice,₹99
+27/09/2020,Pune,Cooking oil,₹59
+05/02/2019,PUNE,Snacks,₹136
+05/10/2021,Pune,Rice,₹390
+02/02/2019,Nashik,Rice,₹86
+08/08/2019,Nagpur,Cooking oil,₹35
+08/10/2019,Nashik,Cooking oil,₹69
+25/12/2019,Nagpur,Snacks,₹45
+03/11/2021,Mumbai,Rice,₹553
+08/06/2020,Nagpur,Cooking oil,₹92
+26/08/2021,Pune,Snacks,₹46
+27/04/2021,MUMBAI,Cooking oil,₹18
+11/09/2019,Pune,Cooking oil,₹127
+07/05/2019, Nashik ,Snacks,₹45
+09/09/2019,Mumbai,Rice,₹778
+13/11/2019,nagpur,Rice,₹58
+26/03/2019,Pune,Rice,₹63
+22/09/2021,Pune,Cooking oil,₹304
+06/06/2020,Nashik,Snacks,₹86
+13/02/2021,Mumbai,Snacks,₹163
+26/09/2021,Pune,Cooking oil,₹72
+17/05/2019,Nagpur,Rice,₹181
+13/03/2021,Nashik,Rice,₹22
+04/06/2021,NASHIK,Cooking oil,₹134
+30/07/2021,NAGPUR,Snacks,₹26
+17/05/2019,Nagpur,Snacks,₹29
+27/08/2019,Nagpur,Snacks,₹31
+20/10/2019,Pune,Rice,₹361
+18/01/2020,Nagpur,Rice,₹59
+19/09/2020,nagpur,Cooking oil,₹105
+14/11/2020,Mumbai,Cooking oil,₹493
+18/04/2021,Mumbai,Rice,₹673
+23/04/2021,Pune,Cooking oil,₹284
+27/01/2019,PUNE,Cooking oil,₹234
+13/01/2019,Nashik,Cooking oil,₹16
+04/03/2019,NASHIK,Snacks,₹29
+18/07/2021,mumbai,Cooking oil,₹123
+12/05/2020,Mumbai,Snacks,n/a
+23/02/2021, Mumbai ,Rice,₹212
+12/09/2019,Mumbai,Snacks,₹1
+09/08/2019,Pune,Rice,₹211
+08/06/2021,Nashik,Cooking oil,₹3
+18/06/2020,Mumbai,Rice,₹467
+10/01/2021,mumbai,Snacks,₹231
+18/11/2021, Nashik ,Cooking oil,₹72
+20/01/2021, Mumbai ,Snacks,₹17
+19/03/2019,Nashik,Rice,₹60
+22/09/2021,Pune,Cooking oil,₹30
+09/08/2021,PUNE,Rice,₹258
+21/03/2021,Nashik,Snacks,₹19
+02/03/2019,Pune,Snacks,₹12
+08/09/2019,Nashik,Snacks,₹14
+08/05/2019,Nashik,Rice,₹26
+17/08/2021, Mumbai ,Snacks,₹72
+20/10/2019, Nagpur ,Cooking oil,₹27
+05/12/2019,NAGPUR,Rice,₹114
+13/08/2021,Nagpur,Snacks,₹42
+14/10/2020,Pune,Rice,₹65
+25/11/2019,NASHIK,Cooking oil,₹132
+06/10/2021,Nashik,Cooking oil,₹9
+21/06/2021,Nashik,Snacks,₹7
+03/11/2021,Mumbai,Snacks,₹127
+25/12/2020, Nashik ,Rice,₹33
+31/12/2020,Pune,Cooking oil,₹187
+19/11/2021,Nashik,Rice,₹2
+10/12/2020, Pune ,Rice,₹464
+01/02/2021,PUNE,Rice,₹66
+17/09/2020,Nashik,Cooking oil,₹52
+15/07/2020,Nagpur,Rice,₹5
+16/10/2021,Nagpur,Rice,₹131
+07/12/2020,Nagpur,Snacks,₹46
+26/09/2021,Nashik,Snacks,₹2
+08/07/2019,Pune,Cooking oil,₹1
+24/06/2020,Nagpur,Cooking oil,₹72
+30/09/2021, Nashik ,Rice,₹125
+13/05/2020,Pune,Rice,₹11
+01/11/2021,Pune,Cooking oil,₹102
+23/10/2021,Mumbai,Rice,₹291
+25/12/2019,Mumbai,Snacks,₹124
+11/06/2021, Pune ,Rice,₹74
+17/04/2019,Nagpur,Rice,₹78
+29/12/2020,Nagpur,Snacks,₹73
+17/11/2019,PUNE,Snacks,₹49
+25/07/2020,Nagpur,Cooking oil,₹22
+05/12/2021,NASHIK,Cooking oil,₹12
+27/04/2021,mumbai,Snacks,₹167
+23/09/2021,NASHIK,Snacks,₹33
+06/12/2021,Nashik,Cooking oil,₹164
+27/07/2019,Mumbai,Snacks,₹26
+12/12/2020,Nagpur,Cooking oil,₹57
+25/08/2019,pune,Cooking oil,₹1
+01/04/2019,Mumbai,Rice,₹447
+22/12/2021,Nashik,Rice,₹168
+13/07/2020, Pune ,Snacks,₹53
+11/02/2019,Mumbai,Rice,₹49
+02/02/2019,NAGPUR,Snacks,₹59
+10/07/2019, Nagpur ,Snacks,₹95
+01/06/2020,Nagpur,Snacks,₹8
+05/11/2020,Mumbai,Rice,₹670
+21/06/2021,Nashik,Snacks,₹80
+23/11/2020,mumbai,Cooking oil,₹244
+24/01/2020,Nashik,Cooking oil,₹42
+22/01/2020,Nashik,Rice,₹22
+17/01/2020,Mumbai,Snacks,₹219
+15/02/2021,Nashik,Rice,₹31
+06/09/2020,nashik,Snacks,₹22
+03/04/2020,Pune,Cooking oil,₹72
+04/04/2020,NASHIK,Snacks,₹42
+18/09/2021,Nagpur,Cooking oil,₹25
+29/12/2021,Mumbai,Snacks,₹295
+22/01/2020,Mumbai,Rice,₹292
+02/09/2021,Mumbai,Snacks,₹237
+12/11/2019,Pune,Rice,₹15
+10/09/2019,Nagpur,Rice,₹81
+24/06/2020,Mumbai,Cooking oil,₹132
+18/07/2020, Nagpur ,Snacks,₹11
+25/10/2019,Nagpur,Snacks,₹62
+12/05/2021,Pune,Cooking oil,₹380
+28/05/2020,Nagpur,Cooking oil,₹88
+23/05/2019,Mumbai,Cooking oil,₹113
+28/12/2020,Mumbai,Cooking oil,₹386
+16/03/2021,Nashik,Cooking oil,₹70
+25/10/2019, Nashik ,Snacks,₹1
+09/03/2020,Nashik,Snacks,₹70
+03/10/2020, Nashik ,Cooking oil,₹117
+28/10/2019,Nagpur,Snacks,₹74
+14/12/2020,pune,Cooking oil,₹161
+20/01/2021,Nashik,Cooking oil,₹71
+20/05/2021,MUMBAI,Cooking oil,₹255
+06/11/2020,Nashik,Snacks,₹83
+25/02/2019,Nashik,Snacks,₹27
+06/10/2020,Nashik,Cooking oil,₹80
+20/06/2019, Nagpur ,Cooking oil,₹70
+25/04/2019, Pune ,Rice,₹242
+29/11/2019,Mumbai,Rice,₹352
+24/11/2020,PUNE,Rice,₹77
+08/09/2021,Nashik,Rice,₹45
+14/10/2021,Pune,Cooking oil,₹147
+26/01/2020,Pune,Cooking oil,₹212
+17/03/2021,Nagpur,Snacks,₹47
+09/07/2021,Mumbai,Rice,₹495
+28/06/2019,Nagpur,Rice,₹12
+19/09/2019,Nashik,Rice,₹131
+17/06/2021,Nashik,Rice,₹161
+17/11/2019,Nashik,Rice,₹100
+22/11/2019,Nashik,Snacks,₹7
+03/02/2019, Mumbai ,Cooking oil,₹4
+26/07/2021,Pune,Rice,₹326
+22/05/2021,Mumbai,Snacks,₹51
+04/12/2021,Pune,Cooking oil,₹36
+23/12/2019,Mumbai,Rice,₹770
+17/02/2021,Mumbai,Snacks,₹160
+15/12/2021,Nashik,Cooking oil,₹24
+21/04/2021,Nashik,Rice,₹83
+27/06/2021,Pune,Cooking oil,₹215
+26/03/2021,Pune,Snacks,₹37
+14/06/2020,Nashik,Cooking oil,₹48
+21/06/2019,mumbai,Cooking oil,₹319
+21/02/2019,Nashik,Cooking oil,₹15
+07/09/2019,Nagpur,Cooking oil,₹71
+29/11/2019, Nashik ,Cooking oil,₹29
+04/08/2021, Nagpur ,Cooking oil,₹37
+26/12/2019,NAGPUR,Snacks,₹5
+22/10/2019,Nagpur,Snacks,₹14
+14/10/2021,Nashik,Cooking oil,₹163
+07/09/2020, Mumbai ,Rice,₹17
+10/12/2019,Nashik,Snacks,₹26
+08/05/2021,Nagpur,Cooking oil,₹82
+21/12/2019, Pune ,Rice,₹248
+03/08/2020,nashik,Cooking oil,₹120
+24/11/2020,NASHIK,Cooking oil,₹43
+29/05/2021,Nagpur,Snacks,₹10
+29/09/2020,NAGPUR,Snacks,₹33
+23/01/2019, Pune ,Rice,₹145
+12/06/2021,Nagpur,Cooking oil,₹52
+11/02/2019,pune,Rice,₹178
+16/04/2021,Nashik,Cooking oil,₹49
+14/01/2019,Nagpur,Rice,₹75
+07/10/2021,Pune,Rice,₹51
+20/04/2019,Mumbai,Snacks,₹229
+14/02/2020,Pune,Rice,₹223
+05/09/2021,MUMBAI,Cooking oil,₹447
+17/07/2019,Mumbai,Cooking oil,₹90
+20/06/2019,PUNE,Cooking oil,₹80
+08/12/2020,Pune,Cooking oil,₹32
+25/10/2019,pune,Cooking oil,₹95
+20/05/2019,Mumbai,Rice,₹354
+20/04/2019,Pune,Cooking oil,₹138
+19/10/2020,Nagpur,Cooking oil,₹23
+13/07/2019,Nashik,Snacks,₹42
+15/01/2021,Mumbai,Cooking oil,₹53
+30/09/2020,Nagpur,Rice,₹119
+15/05/2021,Pune,Cooking oil,₹18
+05/11/2021,nashik,Snacks,₹69
+20/10/2021,Nagpur,Rice,₹54
+25/09/2021,Mumbai,Snacks,₹113
+13/08/2021,NASHIK,Snacks,₹30
+19/04/2021, Nagpur ,Cooking oil,₹160
+24/06/2021,Nashik,Cooking oil,₹52
+29/06/2019, Nashik ,Rice,₹8
+18/02/2020,Pune,Rice,₹148
+02/12/2019,Mumbai,Rice,₹19
+07/04/2021,Pune,Snacks,₹96
+03/05/2021,Mumbai,Cooking oil,₹377
+21/07/2019,Mumbai,Snacks,₹164
+02/10/2021,Nagpur,Cooking oil,₹178
+04/12/2019,Mumbai,Cooking oil,₹76
+26/05/2021,Mumbai,Rice,₹556
+26/10/2021,Nashik,Rice,₹11
+14/12/2019,Nagpur,Cooking oil,₹61
+24/05/2019,Nagpur,Cooking oil,₹41
+28/12/2021,Nashik,Rice,₹42
+09/12/2020,Nagpur,Cooking oil,₹26
+23/08/2021,Mumbai,Cooking oil,₹412
+21/08/2019,Nashik,Cooking oil,₹14
+13/09/2021, Nagpur ,Rice,₹139
+26/09/2021,mumbai,Rice,₹900
+13/04/2019, Nagpur ,Snacks,₹6
+08/08/2020,Nagpur,Snacks,₹72
+02/08/2020,Nashik,Snacks,₹41
+15/09/2019,Mumbai,Cooking oil,₹419
+10/02/2019,pune,Cooking oil,₹8
+12/09/2021,Mumbai,Snacks,₹73
+25/07/2019,Nagpur,Rice,₹6
+02/08/2019,NAGPUR,Snacks,₹26
+07/08/2021,Nashik,Snacks,₹61
+20/05/2019,Nagpur,Cooking oil,₹8
+23/11/2021,Pune,Rice,₹289
+25/08/2019, Mumbai ,Cooking oil,₹123
+06/05/2021, Nashik ,Rice,₹101
+10/09/2021, Nagpur ,Snacks,₹58
+11/11/2020,nagpur,Snacks,₹87
+19/05/2020,Nagpur,Cooking oil,₹35
+31/12/2021,Nashik,Snacks,₹24
+15/10/2019,nagpur,Rice,₹11
+27/09/2019,Nagpur,Cooking oil,₹100
+21/11/2020,PUNE,Rice,₹183
+16/10/2020,Nagpur,Rice,₹13
+21/03/2019,Mumbai,Snacks,₹285
+25/10/2019,Nashik,Snacks,₹10
+31/03/2019,Nagpur,Rice,₹87
+19/10/2019,nagpur,Cooking oil,₹176
+27/11/2021,Nashik,Rice,₹21
+18/01/2020,pune,Snacks,₹141
+29/12/2020,Nagpur,Rice,₹113
+13/02/2020,Nagpur,Cooking oil,₹53
+08/09/2019,Pune,Cooking oil,₹159
+18/01/2021,nashik,Snacks,₹11
+30/05/2020,Nagpur,Snacks,₹6
+28/10/2020,Nagpur,Cooking oil,₹46
+04/07/2019,Pune,Cooking oil,₹185
+01/04/2021,Nashik,Rice,₹142
+18/09/2021,nashik,Cooking oil,₹38
+13/11/2019, Nagpur ,Snacks,₹92
+15/08/2019,Pune,Snacks,₹115
+19/07/2021,Nashik,Cooking oil,₹59
+03/05/2020,Nashik,Snacks,₹47
+16/03/2021,nagpur,Snacks,₹29
+02/10/2020,Nagpur,Snacks,₹100
+15/07/2020,pune,Rice,₹218
+06/01/2021,Pune,Rice,₹223
+24/12/2021,Pune,Rice,₹174
+07/07/2020,Pune,Cooking oil,₹73
+01/03/2019,Nagpur,Snacks,₹15
+15/03/2020,NAGPUR,Rice,₹67
+04/01/2020,NAGPUR,Cooking oil,₹93
+29/06/2020,Nagpur,Cooking oil,₹58
+19/05/2020,NASHIK,Cooking oil,₹114
+16/02/2019,Nashik,Rice,₹80
+23/05/2021,Mumbai,Cooking oil,₹81
+25/06/2020,Mumbai,Snacks,₹107
+08/05/2021,Nagpur,Rice,₹198
+01/11/2021,Nashik,Snacks,₹10
+14/02/2020,Nashik,Snacks,₹12
+06/06/2019,MUMBAI,Snacks,₹108
+22/02/2019,Mumbai,Snacks,₹6
+10/02/2020,Nashik,Cooking oil,₹41
+18/12/2021,nashik,Rice,₹49
+31/01/2019,Nagpur,Cooking oil,₹27
+06/04/2020,Nashik,Rice,₹49
+15/05/2021,Mumbai,Snacks,₹189
+23/04/2021, Mumbai ,Rice,₹41
+24/02/2020,Nashik,Cooking oil,₹94
+03/02/2021,nashik,Rice,₹113
+01/05/2019,MUMBAI,Cooking oil,₹356
+17/04/2020,Mumbai,Cooking oil,₹101
+16/08/2020,Nashik,Snacks,₹57
+22/02/2019,Nagpur,Cooking oil,₹75
+12/08/2020,nashik,Cooking oil,₹32
+21/04/2020,Pune,Snacks,₹16
+01/03/2021,Pune,Snacks,₹138
+09/06/2019,NAGPUR,Rice,₹65
+25/07/2019,Nashik,Rice,₹27
+18/07/2020, Nagpur ,Rice,₹226
+17/06/2019,nagpur,Rice,₹186
+24/06/2020,PUNE,Cooking oil,₹51
+02/05/2019,Nashik,Rice,₹96
+15/01/2019,NAGPUR,Rice,₹121
+28/12/2020,Mumbai,Snacks,₹186
+05/10/2020, Nagpur ,Cooking oil,₹177
+14/04/2019,Mumbai,Rice,₹153
+08/10/2020,Pune,Snacks,₹161
+20/02/2021, Nashik ,Snacks,₹26
+06/02/2021,Nagpur,Snacks,₹16
+25/10/2021,Mumbai,Cooking oil,₹281
+05/06/2019,Nashik,Cooking oil,₹41
+08/05/2019,PUNE,Rice,₹8
+13/09/2020,Nagpur,Cooking oil,₹113
+06/11/2020,Mumbai,Rice,₹99
+18/09/2021,Mumbai,Rice,₹10
+08/09/2019,Nashik,Cooking oil,₹5
+21/11/2019,mumbai,Cooking oil,₹543
+13/07/2021,Nashik,Rice,₹132
+25/03/2019,Nashik,Rice,₹81
+27/09/2020,Nashik,Rice,₹111
+03/03/2021,mumbai,Snacks,₹182
+23/07/2021,Nagpur,Snacks,₹22
+19/02/2019,NAGPUR,Snacks,₹31
+01/07/2019,Pune,Snacks,₹73
+01/12/2019,Mumbai,Cooking oil,₹497
+26/02/2021,Pune,Snacks,₹4
+15/06/2019,pune,Snacks,₹135
+11/04/2019,Nashik,Snacks,₹17
+17/05/2021,MUMBAI,Rice,₹62
+01/05/2019, Nashik ,Rice,₹90
+16/11/2021,pune,Snacks,₹191
+03/11/2020,nashik,Rice,₹152
+30/07/2021,nagpur,Snacks,₹95
+05/11/2021,NAGPUR,Rice,₹60
+01/02/2019,NAGPUR,Cooking oil,₹8
+25/11/2021,Nagpur,Rice,₹65
+29/08/2020,Pune,Rice,₹59
+11/12/2020,NASHIK,Rice,₹95
+22/09/2020,Nagpur,Rice,₹156
+24/10/2019,Mumbai,Cooking oil,₹297
+06/05/2020,Nashik,Cooking oil,₹28
+16/11/2021,Mumbai,Cooking oil,₹508
+20/06/2021,Mumbai,Snacks,₹177
+18/10/2021,Nashik,Rice,₹180
+17/08/2021,nagpur,Rice,₹46
+31/07/2020,Nashik,Cooking oil,₹19
+16/02/2021,Mumbai,Rice,₹559
+28/01/2021,Nagpur,Rice,₹35
+03/04/2020,Mumbai,Rice,₹607
+13/02/2021,Mumbai,Rice,₹181
+10/02/2021,nashik,Snacks,₹75
+07/10/2020,Nashik,Rice,₹166
+05/03/2020, Nashik ,Cooking oil,₹27
+25/01/2020, Pune ,Rice,₹314
+13/05/2020,Mumbai,Snacks,₹40
+24/09/2019,Nagpur,Rice,₹31
+16/11/2019, Nagpur ,Cooking oil,₹72
+18/12/2021,PUNE,Rice,₹269
+10/12/2021,Pune,Snacks,₹4
+26/10/2019,Mumbai,Rice,₹18
+01/11/2019, Mumbai ,Rice,₹244
+11/12/2019,Pune,Snacks,₹35
+16/02/2020,Nashik,Rice,₹45
+29/10/2021,Nagpur,Cooking oil,₹74
+28/11/2020,Mumbai,Rice,₹215
+17/04/2019,Mumbai,Cooking oil,₹72
+01/12/2020,Nashik,Cooking oil,₹62
+29/12/2021,Pune,Cooking oil,₹264
+03/05/2019,Mumbai,Rice,₹96
+27/07/2020,Pune,Rice,₹109
+14/07/2019,Nagpur,Rice,₹249
+10/07/2021,Mumbai,Snacks,₹148
+25/12/2019,Nagpur,Rice,₹151
+12/01/2021,PUNE,Cooking oil,₹108
+03/06/2020,Pune,Rice,₹363
+20/10/2020,nagpur,Snacks,₹58
+20/08/2019,Nashik,Snacks,₹11
+24/08/2019,MUMBAI,Rice,₹79
+15/06/2019,pune,Snacks,₹36
+19/03/2020,Pune,Cooking oil,₹54
+24/11/2020,MUMBAI,Cooking oil,₹66
+06/08/2019,Nashik,Cooking oil,₹24
+28/05/2019, Pune ,Snacks,₹22
+01/07/2021,Mumbai,Cooking oil,₹437
+23/10/2021,nashik,Rice,₹78
+01/08/2019,Pune,Rice,₹18
+09/04/2021,Mumbai,Rice,₹242
+14/02/2020,PUNE,Snacks,₹67
+16/06/2020,NAGPUR,Rice,₹119
+02/10/2020,Mumbai,Rice,₹495
+23/03/2020, Nashik ,Cooking oil,₹119
+18/08/2021,MUMBAI,Cooking oil,₹156
+27/02/2021, Pune ,Cooking oil,₹38
+01/03/2020,pune,Rice,₹41
+29/02/2020,Mumbai,Cooking oil,₹253
+31/10/2020,Nashik,Snacks,₹40
+24/12/2019,Pune,Cooking oil,₹125
+14/05/2021,Nagpur,Cooking oil,₹107
+03/11/2021,Nashik,Snacks,₹71
+28/01/2021,Nashik,Cooking oil,₹52
+28/09/2019,Nagpur,Snacks,₹21
+12/05/2021,Nashik,Snacks,₹4
+09/03/2021,Nashik,Snacks,₹35
+22/12/2021,Nagpur,Snacks,₹23
+03/02/2019,Mumbai,Rice,₹323
+05/03/2021,Mumbai,Cooking oil,₹202
+17/09/2021,NASHIK,Snacks,₹80
+09/08/2019,nashik,Rice,₹22
+02/02/2020,Mumbai,Snacks,₹7
+06/04/2020,NAGPUR,Snacks,₹77
+10/12/2019,Nagpur,Rice,₹15
+23/01/2021,Nashik,Cooking oil,₹61
+05/10/2020,Nashik,Rice,₹20
+17/08/2021,Nagpur,Snacks,₹45
+28/05/2020,Nashik,Snacks,₹48
+17/08/2020,Nashik,Rice,₹89
+09/09/2019,Nashik,Snacks,₹23
+10/01/2020,Pune,Rice,₹77
+28/02/2021,NASHIK,Rice,₹109
+23/10/2020,Nashik,Snacks,₹39
+14/08/2021,Nashik,Cooking oil,₹110
+09/11/2021,Mumbai,Snacks,₹3
+15/09/2020,Nashik,Cooking oil,₹107
+17/11/2020,pune,Snacks,₹57
+05/12/2021,MUMBAI,Snacks,₹121
+14/08/2021,Mumbai,Rice,₹744
+23/07/2019,Nashik,Cooking oil,₹40
+07/11/2021,Mumbai,Snacks,₹448
+28/09/2021,Nagpur,Cooking oil,₹50
+04/03/2019,PUNE,Cooking oil,₹81
+19/01/2021,nagpur,Snacks,₹23
+30/01/2021,Pune,Snacks,₹10
+28/03/2020,Nagpur,Snacks,₹40
+05/08/2019,nashik,Snacks,₹81
+13/07/2020,PUNE,Snacks,₹70
+04/09/2019,Nagpur,Snacks,₹73
+03/09/2021, Pune ,Snacks,₹67
+24/03/2020,NAGPUR,Cooking oil,₹117
+02/11/2020,Pune,Snacks,₹158
+04/08/2019,Pune,Cooking oil,₹177
+04/12/2020,mumbai,Rice,₹524
+24/11/2021,Nashik,Cooking oil,₹16
+20/01/2019,Mumbai,Rice,₹337
+14/04/2021,PUNE,Cooking oil,₹54
+03/01/2021,Nagpur,Rice,₹235
+08/09/2021,Nashik,Cooking oil,₹41
+29/06/2019,Nashik,Rice,₹67
+29/02/2020,NAGPUR,Snacks,₹39
+25/02/2020,pune,Rice,₹87
+17/07/2021,Pune,Snacks,₹85
+27/04/2020,Nashik,Cooking oil,₹99
+29/05/2020,MUMBAI,Rice,₹212
+01/11/2020,nagpur,Rice,₹12
+24/07/2021,Nashik,Cooking oil,₹60
+20/10/2020, Mumbai ,Cooking oil,₹10
+25/07/2020, Pune ,Snacks,₹80
+05/03/2019,Pune,Rice,₹222
+22/02/2019,Nashik,Rice,₹32
+04/12/2021,Nagpur,Cooking oil,₹59
+10/02/2019,nagpur,Rice,₹26
+30/12/2019, Nashik ,Snacks,₹5
+22/01/2021,mumbai,Rice,₹35
+05/07/2021,Mumbai,Rice,₹424
+15/06/2019, Nashik ,Rice,₹153
+25/06/2019,Nagpur,Snacks,₹38
+02/09/2021,,Rice,₹60
+12/01/2021,Mumbai,Cooking oil,₹524
+17/02/2021,nagpur,Rice,₹138
+18/10/2021,Mumbai,Cooking oil,₹518
+20/03/2019,Nagpur,Cooking oil,₹23
+23/09/2021,Nashik,Rice,₹103
+24/11/2021,Nagpur,Cooking oil,₹16
+05/12/2019,Nashik,Rice,₹77
+02/08/2021,Nashik,Rice,₹29
+08/08/2020,Mumbai,Cooking oil,₹521
+14/03/2021, Pune ,Rice,₹333
+24/04/2019,nashik,Rice,₹49
+30/07/2019,mumbai,Rice,₹147
+16/06/2021,Nashik,Snacks,₹27
+06/05/2020,Pune,Rice,₹443
+25/12/2019,PUNE,Snacks,₹45
+17/09/2020,Nashik,Cooking oil,₹23
+22/07/2019,pune,Rice,₹112
+18/10/2019,Mumbai,Snacks,₹60
+12/08/2020,Nagpur,Snacks,₹27
+24/06/2021,Nagpur,Snacks,₹16
+30/10/2019,Pune,Cooking oil,₹213
+13/11/2021,Mumbai,Cooking oil,₹19
+04/10/2019,MUMBAI,Snacks,₹267
+16/02/2019,nagpur,Rice,₹122
+06/05/2020,Nagpur,Rice,₹24
+16/09/2019,Nashik,Cooking oil,₹23
+22/05/2020,Mumbai,Cooking oil,₹369
+07/12/2019,Pune,Rice,₹48
+14/12/2019,Nagpur,Cooking oil,₹29
+24/11/2020,Nashik,Rice,₹15
+08/08/2020, Mumbai ,Rice,₹156
+02/09/2019,pune,Rice,₹56
+15/04/2020,pune,Rice,₹340
+13/08/2019,Nashik,Cooking oil,₹125
+02/11/2020,Pune,Cooking oil,₹171
+09/10/2019,Pune,Rice,₹74
+13/11/2019,MUMBAI,Snacks,₹42
+30/04/2020,Pune,Cooking oil,₹14
+22/02/2019,nagpur,Snacks,₹15
+05/11/2020,Nagpur,Cooking oil,₹171
+16/05/2020,nagpur,Snacks,₹22
+17/04/2019, Nashik ,Cooking oil,₹105
+15/06/2020,Pune,Cooking oil,₹181
+05/10/2019,PUNE,Snacks,₹132
+02/03/2021,Mumbai,Cooking oil,₹356
+05/02/2021,Nagpur,Cooking oil,₹145
+31/05/2020,Pune,Cooking oil,₹202
+27/09/2021,Mumbai,Cooking oil,₹251
+19/04/2021,Nagpur,Cooking oil,₹4
+26/04/2020,Nagpur,Snacks,₹34
+08/12/2020,Mumbai,Cooking oil,₹60
+25/01/2019,Mumbai,Cooking oil,₹174
+22/01/2020, Pune ,Snacks,₹34
+14/08/2021,Nashik,Cooking oil,₹20
+11/03/2019,Mumbai,Rice,₹77
+27/12/2020,Nashik,Rice,₹109
+10/08/2019,NAGPUR,Cooking oil,₹120
+12/03/2020,MUMBAI,Rice,₹553
+20/06/2019,Nashik,Snacks,₹15
+07/07/2020,Pune,Rice,₹147
+26/03/2020,mumbai,Snacks,₹115
+10/04/2019,Nagpur,Cooking oil,₹44
+27/11/2019,Nagpur,Rice,₹184
+17/09/2020,nashik,Rice,₹69
+07/08/2021,Nashik,Rice,₹117
+26/07/2020,Nagpur,Cooking oil,₹122
+03/11/2019,Nagpur,Snacks,₹22
+11/09/2019,Pune,Rice,₹340
+04/04/2021,Pune,Snacks,₹12
+24/06/2019,Mumbai,Snacks,₹171
+14/12/2019,Mumbai,Snacks,₹174
+23/07/2019,Pune,Rice,₹15
+09/11/2019,Mumbai,Snacks,₹185
+23/11/2020, Nagpur ,Cooking oil,₹16
+27/01/2020,Pune,Snacks,₹21
+09/04/2019,Pune,Snacks,₹55
+21/08/2020,Mumbai,Snacks,₹246
+13/09/2020,Nashik,Snacks,₹19
+06/08/2021,Mumbai,Rice,₹183
+11/04/2019,Nashik,Rice,₹78
+24/10/2019,Nashik,Cooking oil,₹95
+10/03/2019, Pune ,Snacks,₹124
+31/10/2021,Pune,Cooking oil,₹196
+03/07/2021,Nagpur,Cooking oil,₹18
+13/10/2021,Mumbai,Rice,₹238
+19/01/2019,Pune,Snacks,₹128
+29/07/2021,pune,Snacks,₹94
+29/07/2020,Nagpur,Snacks,₹78
+23/01/2019,Nashik,Snacks,₹5
+05/10/2020, Pune ,Cooking oil,₹74
+22/04/2019,MUMBAI,Cooking oil,₹277
+25/05/2020,Nashik,Rice,₹114
+16/08/2020,Nagpur,Rice,₹204
+05/05/2019,Nagpur,Cooking oil,₹125
+06/12/2020,pune,Snacks,₹40
+22/11/2020,Pune,Rice,₹260
+17/08/2019,Mumbai,Cooking oil,₹150
+07/12/2020,Nashik,Snacks,₹47
+23/12/2020,Pune,Rice,₹2
+20/05/2020,Nashik,Rice,₹68
+21/06/2021,Mumbai,Rice,₹117
+17/04/2021,Pune,Rice,₹125
+25/05/2020,Pune,Cooking oil,₹68
+04/04/2020,Nashik,Snacks,₹4
+17/07/2020,NASHIK,Snacks,₹2
+08/06/2019,PUNE,Rice,₹239
+12/04/2020,Nagpur,Cooking oil,₹129
+12/05/2020,Pune,Snacks,₹84
+23/11/2021,Mumbai,Cooking oil,₹317
+14/08/2021,Nagpur,Rice,₹-25
+10/07/2020,Nagpur,Snacks,₹40
+18/07/2019,Mumbai,Cooking oil,₹239
+10/11/2020, Nashik ,Snacks,₹43
+14/04/2021,Nagpur,Snacks,₹107
+17/03/2021,Mumbai,Rice,₹145
+03/07/2019,Nashik,Snacks,₹38
+11/08/2020,Mumbai,Cooking oil,₹23
+15/03/2021,Nashik,Cooking oil,₹0
+30/10/2020,Nagpur,Snacks,₹9
+02/01/2019,Mumbai,Snacks,₹236
+23/04/2020,Nagpur,Rice,₹74
+28/07/2021,NAGPUR,Rice,₹211
+07/06/2020,Nagpur,Snacks,₹96
+07/02/2020, Mumbai ,Rice,₹271
+26/06/2021,Mumbai,Snacks,₹88
+29/10/2019,Mumbai,Cooking oil,₹304
+26/11/2021,Pune,Rice,₹178
+24/02/2021,nagpur,Cooking oil,₹3
+29/06/2020, Pune ,Snacks,₹58
+14/11/2020,MUMBAI,Snacks,₹253
+03/06/2019,Nashik,Snacks,₹31
+24/07/2021,Nashik,Rice,₹65
+15/02/2020,Nagpur,Snacks,₹49
+09/05/2020,Nashik,Cooking oil,₹26
+09/05/2019,Nagpur,Rice,₹33
+15/09/2019,Pune,Snacks,₹110
+13/12/2021,Mumbai,Rice,₹78
+22/08/2020,Nagpur,Cooking oil,₹76
+26/01/2019,Nashik,Cooking oil,₹3
+03/08/2021,Pune,Cooking oil,₹76
+09/12/2020,Nashik,Snacks,₹55
+07/07/2020,MUMBAI,Snacks,₹299
+29/07/2021,MUMBAI,Snacks,₹271
+12/09/2021,Pune,Rice,₹117
+13/12/2019,Mumbai,Cooking oil,₹86
+09/02/2020,nashik,Rice,₹150
+01/09/2020,Mumbai,Cooking oil,₹152
+26/08/2020,pune,Cooking oil,₹248
+23/05/2021, Pune ,Rice,₹197
+16/06/2020, Nagpur ,Rice,₹17
+10/04/2020, Nagpur ,Rice,₹77
+09/04/2019,Pune,Rice,₹1
+26/10/2020, Mumbai ,Snacks,₹156
+22/05/2019,Nagpur,Snacks,₹19
+13/10/2021,Pune,Snacks,₹17
+15/06/2019, Nagpur ,Cooking oil,₹19
+18/01/2020,Mumbai,Rice,₹382
+18/11/2019,Pune,Cooking oil,₹96
+04/11/2020,Nagpur,Cooking oil,₹53
+11/09/2020,Pune,Snacks,₹117
+30/09/2020,Mumbai,Rice,₹169
+03/10/2019,mumbai,Snacks,₹191
+21/02/2021,Nashik,Cooking oil,₹74
+09/06/2019,Nagpur,Cooking oil,₹106
+09/08/2020,Nagpur,Snacks,₹26
+05/06/2021,Pune,Rice,₹439
+11/07/2021, Pune ,Rice,₹55
+25/04/2019,Nagpur,Cooking oil,₹132
+11/10/2020,Pune,Snacks,₹9
+12/07/2019,Nagpur,Snacks,₹17
+25/02/2019,nagpur,Rice,₹108
+04/07/2021, Nashik ,Snacks,₹4
+15/10/2019,Mumbai,Cooking oil,₹98
+04/07/2020,Nashik,Rice,₹122
+25/03/2020,Nagpur,Cooking oil,₹85
+20/05/2021,Pune,Snacks,₹104
+23/10/2019,Nashik,Rice,₹12
+19/08/2021,Pune,Cooking oil,₹272
+20/03/2021,MUMBAI,Rice,₹661
+04/06/2019,MUMBAI,Rice,₹115
+02/07/2019,Nashik,Rice,₹189
+29/02/2020,Mumbai,Rice,₹594
+02/08/2019,Pune,Rice,₹211
+25/08/2019,Mumbai,Rice,₹700
+01/10/2019,nagpur,Rice,₹123
+09/11/2019, Nashik ,Rice,₹58
+26/09/2019,Nashik,Rice,₹67
+18/12/2020,Nashik,Snacks,₹7
+20/04/2019,mumbai,Rice,₹275
+10/08/2021,Pune,Snacks,₹34
+10/05/2020,Nashik,Snacks,₹11
+05/10/2021,mumbai,Snacks,₹15
+09/10/2019,Mumbai,Rice,₹687
+18/06/2021,Nagpur,Rice,₹48
+06/04/2021,Nashik,Snacks,₹91
+11/09/2019,Pune,Snacks,₹51
+06/07/2019, Nagpur ,Rice,₹17
+26/11/2021,Pune,Snacks,₹39
+15/12/2019,Nashik,Cooking oil,₹37
+02/04/2020,Pune,Snacks,₹104
+28/02/2021,Nagpur,Snacks,₹71
+04/09/2021,PUNE,Rice,₹353
+31/08/2020,Pune,Cooking oil,₹63
+18/10/2020,mumbai,Cooking oil,₹808
+17/02/2021,Nagpur,Rice,₹16
+06/08/2020,Pune,Snacks,₹40
+20/06/2021,Pune,Rice,₹2
+18/11/2020,Nagpur,Rice,₹93
+11/02/2019, Nashik ,Cooking oil,₹55
+14/03/2019,Mumbai,Rice,₹753
+01/02/2019,Pune,Snacks,₹10
+20/01/2019, Mumbai ,Cooking oil,₹25
+26/08/2020,Nashik,Snacks,₹9
+06/09/2019, Nashik ,Cooking oil,₹129
+12/07/2020,mumbai,Cooking oil,₹217
+17/10/2021,Mumbai,Cooking oil,₹57
+06/02/2020,NASHIK,Cooking oil,₹25
+07/03/2020,Pune,Snacks,₹21
+30/07/2020,Nagpur,Cooking oil,₹82
+07/06/2021,Pune,Snacks,₹58
+07/03/2019,Nashik,Cooking oil,₹135
+27/06/2021,Pune,Cooking oil,₹134
+10/09/2020,Mumbai,Cooking oil,₹33
+23/01/2019,Pune,Cooking oil,₹77
+01/04/2021,MUMBAI,Cooking oil,₹549
+31/03/2020,nagpur,Rice,₹159
+24/04/2020,Mumbai,Rice,₹107
+13/01/2020,Nagpur,Cooking oil,₹2
+04/09/2020,nagpur,Snacks,₹60
+16/08/2020,Pune,Snacks,₹133
+18/01/2021,Mumbai,Rice,₹806
+23/12/2021, Nashik ,Snacks,₹64
+27/02/2020,Nagpur,Cooking oil,₹18
+20/09/2021, Nagpur ,Snacks,₹7
+05/08/2021,Mumbai,Rice,₹83
+30/06/2020, Mumbai ,Rice,₹249
+19/11/2019,Mumbai,Cooking oil,₹74
+30/01/2020,Mumbai,Cooking oil,₹162
+17/07/2019,Mumbai,Snacks,₹166
+16/05/2021, Pune ,Snacks,₹38
+07/03/2020,Mumbai,Snacks,₹69
+16/03/2020,Nagpur,Cooking oil,₹16
+08/04/2019,PUNE,Rice,₹178
+20/03/2019,Nashik,Cooking oil,₹18
+11/12/2021,Mumbai,Cooking oil,₹400
+13/06/2021,Mumbai,Snacks,₹143
+21/10/2020,Pune,Snacks,₹100
+10/04/2019,Nashik,Rice,₹82
+18/10/2021,Nashik,Snacks,₹10
+18/03/2019,PUNE,Snacks,₹61
+17/09/2019, Nagpur ,Rice,₹153
+16/11/2021,Nagpur,Snacks,₹81
+13/10/2021,Nashik,Snacks,₹38
+07/08/2019,Nashik,Rice,₹156
+04/02/2020,Mumbai,Snacks,₹294
+13/01/2021,NASHIK,Rice,₹100
+09/02/2021,pune,Rice,₹352
+07/03/2019,Mumbai,Snacks,₹58
+31/02/2020,Pune,Rice,₹40
+27/10/2021, Nagpur ,Rice,₹155
+26/12/2020,Nagpur,Cooking oil,₹147
+20/06/2019,Pune,Cooking oil,₹256
+05/01/2019,Nagpur,Cooking oil,₹136
+27/08/2021,Nashik,Rice,₹126
+30/01/2020,Mumbai,Snacks,₹133
+18/04/2021,Mumbai,Snacks,₹9
+08/04/2019, Nagpur ,Cooking oil,₹2
+30/12/2021,Nashik,Snacks,₹29
+24/08/2020,Nashik,Rice,₹68
+15/08/2021,NASHIK,Cooking oil,₹61
+09/04/2020,Nagpur,Cooking oil,₹22
+08/06/2021, Nagpur ,Cooking oil,₹57
+14/05/2019,nashik,Cooking oil,₹86
+15/07/2021,Nashik,Snacks,₹68
+19/02/2021,Nashik,Cooking oil,₹66
+07/03/2020,pune,Snacks,₹165
+22/11/2020,Pune,Snacks,₹39
+17/08/2021,Mumbai,Snacks,₹52
+18/03/2020,Mumbai,Cooking oil,₹30
+18/08/2019,Mumbai,Cooking oil,₹329
+06/11/2021,Pune,Snacks,₹60
+31/01/2019,Mumbai,Cooking oil,₹397
+10/11/2020,Nashik,Snacks,₹4
+25/04/2021,Pune,Snacks,₹109
+23/02/2019,MUMBAI,Cooking oil,₹312
+11/01/2020,Nashik,Snacks,₹10
+14/03/2019,Mumbai,Cooking oil,₹313
+09/01/2019,mumbai,Rice,₹289
+17/03/2021,Mumbai,Rice,₹184
+09/09/2019,Mumbai,Snacks,₹157
+03/02/2021,Pune,Snacks,₹33
+28/09/2020,Pune,Snacks,₹44
+05/03/2019,Nagpur,Rice,₹63
+14/04/2020,NASHIK,Cooking oil,₹47
+23/05/2021,nagpur,Rice,₹11
+04/05/2019,Mumbai,Snacks,₹158
+21/08/2021,Pune,Rice,₹196
+10/02/2020,NASHIK,Snacks,₹85
+21/10/2019,Pune,Snacks,₹39
+01/04/2021,Nagpur,Snacks,₹24
+22/07/2019,NAGPUR,Cooking oil,₹85
+16/11/2021,MUMBAI,Rice,₹361
+04/02/2020,Pune,Cooking oil,₹129
+07/04/2019,Pune,Snacks,₹22
+02/01/2019,nagpur,Snacks,₹34
+08/11/2021, Nagpur ,Snacks,₹36
+11/01/2020,NASHIK,Cooking oil,₹15
+02/01/2020,Nagpur,Snacks,₹32
+06/06/2020,Nagpur,Rice,₹154
+06/09/2020,MUMBAI,Snacks,₹190
+09/05/2021,Nashik,Rice,₹4
+03/01/2019,pune,Snacks,₹31
+08/06/2019,nashik,Cooking oil,₹75
+24/09/2020,Nagpur,Cooking oil,₹9
+19/02/2019,pune,Snacks,₹36
+31/12/2021,Pune,Cooking oil,₹87
+15/07/2019,Nashik,Snacks,₹17
+16/03/2020,Nagpur,Snacks,₹44
+25/12/2020,Mumbai,Rice,₹165
+21/03/2020,mumbai,Rice,₹291
+10/09/2020, Nagpur ,Snacks,₹32
+21/05/2019,PUNE,Rice,₹49
+13/04/2019,Nashik,Snacks,₹58
+17/07/2019,Pune,Snacks,₹108
+25/04/2020,Nagpur,Rice,₹127
+14/02/2019,nashik,Cooking oil,₹86
+19/11/2019,NASHIK,Snacks,₹48
+29/12/2020,nashik,Cooking oil,₹1
+21/10/2020,Pune,Rice,₹319
+25/05/2021,Nagpur,Rice,₹103
+29/06/2020,Nashik,Rice,₹60
+03/10/2021,Nagpur,Snacks,₹130
+10/11/2020,mumbai,Snacks,₹184
+11/05/2019, Pune ,Rice,₹370
+14/04/2021,Nagpur,Cooking oil,₹71
+10/02/2019,MUMBAI,Cooking oil,₹305
+25/06/2019,Pune,Rice,₹86
+30/03/2019,Nagpur,Cooking oil,₹42
+07/09/2019,Mumbai,Rice,₹61
+15/10/2021,Pune,Cooking oil,₹144
+17/12/2019,Nashik,Cooking oil,₹66
+13/06/2019,MUMBAI,Rice,₹275
+19/07/2019,mumbai,Rice,₹153
+22/05/2021,Nashik,Cooking oil,₹3
+28/02/2019,nashik,Snacks,₹53
+21/04/2019,Mumbai,Snacks,₹97
+26/08/2020, Mumbai ,Snacks,₹124
+13/11/2019,Pune,Rice,₹195
+29/05/2020,Mumbai,Rice,₹595
+30/04/2019,Nagpur,Rice,₹107
+17/10/2020,Pune,Cooking oil,₹212
+13/03/2019,Nashik,Cooking oil,₹12
+04/05/2021, Mumbai ,Rice,₹393
+04/03/2021,Nashik,Rice,₹145
+14/06/2020,Nashik,Snacks,₹1
+14/07/2021,pune,Cooking oil,₹43
+30/11/2021,NAGPUR,Cooking oil,₹98
+12/09/2019, Nashik ,Snacks,₹61
+23/05/2021,Nashik,Cooking oil,₹86
+28/03/2019,NASHIK,Snacks,₹37
+11/01/2020,Nashik,Snacks,₹34
+03/08/2020,Mumbai,Cooking oil,₹141
+19/12/2019,Nashik,Snacks,₹66
+07/11/2021,Pune,Cooking oil,₹42
+17/09/2019,Pune,Cooking oil,₹35
+21/09/2020,Pune,Rice,₹222
+07/03/2020,Nagpur,Rice,₹49
+29/09/2019,Pune,Rice,₹60
+18/10/2021,PUNE,Rice,₹127
+30/01/2019,Nashik,Rice,₹22
+24/07/2019, Nagpur ,Cooking oil,₹14
+11/11/2019,Nagpur,Cooking oil,₹22
+26/06/2021,Mumbai,Cooking oil,₹197
+15/02/2020, Mumbai ,Rice,₹8
+01/08/2021,Pune,Snacks,₹147
+15/02/2020,Nagpur,Cooking oil,₹124
+14/01/2021,Nagpur,Cooking oil,₹132
+19/02/2019,Mumbai,Snacks,₹209
+06/02/2021,Nagpur,Snacks,₹40
+05/04/2019,Mumbai,Cooking oil,₹245
+14/12/2021,Mumbai,Snacks,₹25
+27/11/2019, Nashik ,Rice,₹80
+03/03/2020,MUMBAI,Cooking oil,₹427
+02/01/2021,Nashik,Rice,₹69
+27/09/2020,Pune,Rice,₹206
+05/07/2021,Nashik,Cooking oil,₹74
+21/06/2020, Mumbai ,Cooking oil,₹13
+05/07/2020,nashik,Rice,₹113
+10/06/2020,Pune,Rice,₹38
+21/09/2019,Pune,Snacks,₹26
+28/04/2019,Nashik,Snacks,₹16
+08/12/2019,Pune,Rice,₹156
+22/05/2019, Nashik ,Snacks,₹10
+08/07/2021,Nagpur,Rice,₹74
+29/05/2019,Pune,Cooking oil,₹125
+14/09/2020,nashik,Snacks,₹65
+06/04/2020,Nashik,Rice,₹84
+17/03/2020,Pune,Rice,₹67
+27/03/2021,Nagpur,Cooking oil,₹121
+06/02/2021,PUNE,Rice,₹68
+29/03/2020,Mumbai,Rice,₹15
+20/03/2020,Nagpur,Snacks,₹43
+12/06/2020,Pune,Snacks,₹100
+28/03/2021,Nagpur,Rice,₹163
+25/05/2019,Mumbai,Cooking oil,₹164
+26/12/2020,Mumbai,Cooking oil,₹218
+25/05/2021,nashik,Rice,₹173
+06/09/2020,Nashik,Rice,₹53
+26/11/2021, Nashik ,Cooking oil,₹133
+14/12/2020,Pune,Snacks,₹32
+15/03/2021,Pune,Snacks,₹52
+13/05/2021, Mumbai ,Snacks,₹169
+01/09/2020,Pune,Snacks,₹48
+15/07/2020,Nashik,Snacks,₹68
+20/06/2020,Mumbai,Cooking oil,₹463
+25/01/2021,pune,Cooking oil,₹208
+12/12/2021,Nagpur,Snacks,₹56
+25/04/2021,Nashik,Snacks,₹17
+08/01/2020,Nagpur,Rice,₹133
+12/07/2021,Nashik,Snacks,₹38
+06/01/2020,PUNE,Rice,₹77
+08/10/2021,Nashik,Cooking oil,₹45
+23/01/2019,Pune,Rice,₹275
+26/12/2021, Nagpur ,Rice,₹170
+22/02/2021,Mumbai,Cooking oil,₹36
+12/10/2020,Mumbai,Cooking oil,₹11
+09/07/2021,Pune,Snacks,₹31
+08/12/2019,Pune,Cooking oil,₹164
+06/01/2019,NAGPUR,Snacks,₹30
+21/02/2021,Pune,Cooking oil,₹270
+30/01/2021,NASHIK,Snacks,₹14
+26/01/2020,Nashik,Rice,₹141
+19/05/2020,Nagpur,Snacks,₹90
+15/07/2021,Nagpur,Cooking oil,₹44
+14/03/2021,Mumbai,Cooking oil,₹178
+18/04/2021, Nagpur ,Rice,₹72
+10/09/2019,Nashik,Rice,₹20
+23/08/2019,nagpur,Snacks,₹52
+28/04/2019,PUNE,Cooking oil,₹88
+01/06/2020,Nashik,Rice,₹133
+15/02/2019,PUNE,Cooking oil,₹17
+21/02/2019,Mumbai,Snacks,₹113
+15/08/2020,Pune,Cooking oil,₹42
+26/02/2021,Pune,Cooking oil,₹43
+25/08/2020,PUNE,Snacks,₹28
+04/10/2019,Nashik,Rice,₹45
+02/07/2020,Nagpur,Rice,₹68
+04/06/2020, Nashik ,Rice,₹43
+02/08/2020,Mumbai,Rice,₹25
+11/08/2019,Mumbai,Snacks,₹102
+03/12/2021,Nagpur,Cooking oil,₹40
+31/01/2021,nashik,Rice,₹67
+13/11/2020,Pune,Cooking oil,₹124
+31/07/2020,Mumbai,Rice,₹515
+16/03/2019,Nashik,Snacks,₹31
+26/03/2020,Nashik,Rice,₹103
+30/06/2021,Mumbai,Cooking oil,₹509
+28/01/2021,Nagpur,Cooking oil,₹68
+10/02/2021,MUMBAI,Cooking oil,₹88
+08/09/2021,Nashik,Cooking oil,₹130
+26/06/2021,Mumbai,Rice,₹253
+05/04/2021,mumbai,Snacks,₹257
+23/03/2019,Nagpur,Snacks,₹62
+18/11/2021,Nagpur,Cooking oil,₹139
+09/10/2021,Mumbai,Snacks,₹220
+14/03/2020,Pune,Snacks,₹22
+23/03/2021,nagpur,Cooking oil,₹82
+28/05/2019,nagpur,Rice,₹52
+12/05/2019,mumbai,Rice,₹394
+26/01/2021,Mumbai,Rice,₹108
+18/10/2020,Mumbai,Snacks,₹6
+27/05/2020,Mumbai,Cooking oil,₹266
+27/10/2020,Nashik,Cooking oil,₹18
+06/06/2020,Nagpur,Snacks,₹16
+08/04/2020,NASHIK,Rice,₹94
+11/04/2019,Nagpur,Snacks,₹13
+30/04/2019,Nagpur,Rice,₹79
+26/05/2020,Nashik,Rice,₹57
+12/12/2019,Nagpur,Cooking oil,₹115
+12/02/2020, Pune ,Snacks,₹123
+10/11/2021,Nagpur,Snacks,₹50
+11/06/2021, Nagpur ,Snacks,₹74
+20/05/2021, Nashik ,Snacks,₹84

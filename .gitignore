@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+*.duckdb
+*.duckdb.wal
+node_modules/
+site/stockcast-demo.html
+lake/

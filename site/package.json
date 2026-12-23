@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "esbuild main.js --bundle --minify --format=iife --outfile=app.js",
+    "single": "node single.mjs"
+  },
+  "devDependencies": { "esbuild": "^0.25.0", "three": "^0.180.0" }
+}

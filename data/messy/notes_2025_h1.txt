@@ -1,0 +1,73 @@
+Month         Location      Product         Total
+Jan 2025      Pune          Rice            690
+Feb 2025      Pune          Rice            715
+Mar 2025      Pune          Rice            749
+Apr 2025      Pune          Rice            755
+May 2025      Pune          Rice            675
+Jun 2025      Pune          Rice            741
+Jan 2025      Pune          Cooking oil     526
+Feb 2025      Pune          Cooking oil     550
+Mar 2025      Pune          Cooking oil     583
+Apr 2025      Pune          Cooking oil     508
+May 2025      Pune          Cooking oil     534
+Jun 2025      Pune          Cooking oil     539
+Jan 2025      Pune          Snacks          303
+Feb 2025      Pune          Snacks          291
+Mar 2025      Pune          Snacks          314
+Apr 2025      Pune          Snacks          301
+May 2025      Pune          Snacks          304
+Jun 2025      Pune          Snacks          304
+Jan 2025      Mumbai        Rice            1,446
+Feb 2025      Mumbai        Rice            1,388
+Mar 2025      Mumbai        Rice            1,235
+Apr 2025      Mumbai        Rice            1,340
+May 2025      Mumbai        Rice            1,315
+Jun 2025      Mumbai        Rice            1,396
+Jan 2025      Mumbai        Cooking oil     972
+Feb 2025      Mumbai        Cooking oil     962
+Mar 2025      Mumbai        Cooking oil     1,082
+Apr 2025      Mumbai        Cooking oil     1,029
+May 2025      Mumbai        Cooking oil     1,046
+Jun 2025      Mumbai        Cooking oil     1,029
+Jan 2025      Mumbai        Snacks          559
+Feb 2025      Mumbai        Snacks          593
+Mar 2025      Mumbai        Snacks          633
+Apr 2025      Mumbai        Snacks          569
+May 2025      Mumbai        Snacks          556
+Jun 2025      Mumbai        Snacks          609
+Jan 2025      Nagpur        Rice            413
+Feb 2025      Nagpur        Rice            405
+Mar 2025      Nagpur        Rice            442
+Apr 2025      Nagpur        Rice            408
+May 2025      Nagpur        Rice            448
+Jun 2025      Nagpur        Rice            440
+Jan 2025      Nagpur        Cooking oil     320
+Feb 2025      Nagpur        Cooking oil     293
+Mar 2025      Nagpur        Cooking oil     338
+Apr 2025      Nagpur        Cooking oil     330
+May 2025      Nagpur        Cooking oil     308
+Jun 2025      Nagpur        Cooking oil     306
+Jan 2025      Nagpur        Snacks          175
+Feb 2025      Nagpur        Snacks          175
+Mar 2025      Nagpur        Snacks          204
+Apr 2025      Nagpur        Snacks          185
+May 2025      Nagpur        Snacks          179
+Jun 2025      Nagpur        Snacks          179
+Jan 2025      Nashik        Rice            348
+Feb 2025      Nashik        Rice            352
+Mar 2025      Nashik        Rice            350
+Apr 2025      Nashik        Rice            341
+May 2025      Nashik        Rice            359
+Jun 2025      Nashik        Rice            372
+Jan 2025      Nashik        Cooking oil     268
+Feb 2025      Nashik        Cooking oil     249
+Mar 2025      Nashik        Cooking oil     279
+Apr 2025      Nashik        Cooking oil     247
+May 2025      Nashik        Cooking oil     267
+Jun 2025      Nashik        Cooking oil     258
+Jan 2025      Nashik        Snacks          149
+Feb 2025      Nashik        Snacks          149
+Mar 2025      Nashik        Snacks          179
+Apr 2025      Nashik        Snacks          150
+May 2025      Nashik        Snacks          154
+Jun 2025      Nashik        Snacks          149

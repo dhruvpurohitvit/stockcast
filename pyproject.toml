@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stockcast"
+version = "0.1.0"
+description = "Turns messy sales files into forecasts and order amounts"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.1", "pandas>=2.2", "numpy", "httpx", "fastapi", "uvicorn", "python-multipart",
+    "lightgbm>=4", "scikit-learn", "statsmodels", "openpyxl", "pdfplumber", "pillow", "pytesseract",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov", "ruff"]
+
+[project.scripts]
+stockcast = "stockcast.pipeline:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+lint.select = ["E", "F", "I", "B", "UP", "SIM"]

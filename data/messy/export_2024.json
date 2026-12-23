@@ -1,0 +1,868 @@
+{
+ "rows": [
+  {
+   "period": "2024-01",
+   "store": "PUNE",
+   "sku": "Rice",
+   "units": 633
+  },
+  {
+   "period": "2024-02",
+   "store": "PUNE",
+   "sku": "Rice",
+   "units": 661
+  },
+  {
+   "period": "2024-03",
+   "store": "PUNE",
+   "sku": "Rice",
+   "units": 649
+  },
+  {
+   "period": "2024-04",
+   "store": "PUNE",
+   "sku": "Rice",
+   "units": 651
+  },
+  {
+   "period": "2024-05",
+   "store": "PUNE",
+   "sku": "Rice",
+   "units": 664
+  },
+  {
+   "period": "2024-06",
+   "store": "PUNE",
+   "sku": "Rice",
+   "units": 641
+  },
+  {
+   "period": "2024-07",
+   "store": "PUNE",
+   "sku": "Rice",
+   "units": 680
+  },
+  {
+   "period": "2024-08",
+   "store": "PUNE",
+   "sku": "Rice",
+   "units": 668
+  },
+  {
+   "period": "2024-09",
+   "store": "PUNE",
+   "sku": "Rice",
+   "units": 687
+  },
+  {
+   "period": "2024-10",
+   "store": "PUNE",
+   "sku": "Rice",
+   "units": 707
+  },
+  {
+   "period": "2024-11",
+   "store": "PUNE",
+   "sku": "Rice",
+   "units": 745
+  },
+  {
+   "period": "2024-12",
+   "store": "PUNE",
+   "sku": "Rice",
+   "units": 704
+  },
+  {
+   "period": "2024-01",
+   "store": "PUNE",
+   "sku": "Cooking oil",
+   "units": 462
+  },
+  {
+   "period": "2024-02",
+   "store": "PUNE",
+   "sku": "Cooking oil",
+   "units": 473
+  },
+  {
+   "period": "2024-03",
+   "store": "PUNE",
+   "sku": "Cooking oil",
+   "units": 502
+  },
+  {
+   "period": "2024-04",
+   "store": "PUNE",
+   "sku": "Cooking oil",
+   "units": 475
+  },
+  {
+   "period": "2024-05",
+   "store": "PUNE",
+   "sku": "Cooking oil",
+   "units": 453
+  },
+  {
+   "period": "2024-06",
+   "store": "PUNE",
+   "sku": "Cooking oil",
+   "units": 487
+  },
+  {
+   "period": "2024-07",
+   "store": "PUNE",
+   "sku": "Cooking oil",
+   "units": 495
+  },
+  {
+   "period": "2024-08",
+   "store": "PUNE",
+   "sku": "Cooking oil",
+   "units": 514
+  },
+  {
+   "period": "2024-09",
+   "store": "PUNE",
+   "sku": "Cooking oil",
+   "units": 508
+  },
+  {
+   "period": "2024-10",
+   "store": "PUNE",
+   "sku": "Cooking oil",
+   "units": 559
+  },
+  {
+   "period": "2024-11",
+   "store": "PUNE",
+   "sku": "Cooking oil",
+   "units": 548
+  },
+  {
+   "period": "2024-12",
+   "store": "PUNE",
+   "sku": "Cooking oil",
+   "units": 546
+  },
+  {
+   "period": "2024-01",
+   "store": "PUNE",
+   "sku": "Snacks",
+   "units": 259
+  },
+  {
+   "period": "2024-02",
+   "store": "PUNE",
+   "sku": "Snacks",
+   "units": 267
+  },
+  {
+   "period": "2024-03",
+   "store": "PUNE",
+   "sku": "Snacks",
+   "units": 313
+  },
+  {
+   "period": "2024-04",
+   "store": "PUNE",
+   "sku": "Snacks",
+   "units": 296
+  },
+  {
+   "period": "2024-05",
+   "store": "PUNE",
+   "sku": "Snacks",
+   "units": 281
+  },
+  {
+   "period": "2024-06",
+   "store": "PUNE",
+   "sku": "Snacks",
+   "units": 294
+  },
+  {
+   "period": "2024-07",
+   "store": "PUNE",
+   "sku": "Snacks",
+   "units": 283
+  },
+  {
+   "period": "2024-08",
+   "store": "PUNE",
+   "sku": "Snacks",
+   "units": 269
+  },
+  {
+   "period": "2024-09",
+   "store": "PUNE",
+   "sku": "Snacks",
+   "units": 291
+  },
+  {
+   "period": "2024-10",
+   "store": "PUNE",
+   "sku": "Snacks",
+   "units": 391
+  },
+  {
+   "period": "2024-11",
+   "store": "PUNE",
+   "sku": "Snacks",
+   "units": 363
+  },
+  {
+   "period": "2024-12",
+   "store": "PUNE",
+   "sku": "Snacks",
+   "units": 299
+  },
+  {
+   "period": "2024-01",
+   "store": "MUMBAI",
+   "sku": "Rice",
+   "units": 1284
+  },
+  {
+   "period": "2024-02",
+   "store": "MUMBAI",
+   "sku": "Rice",
+   "units": 1191
+  },
+  {
+   "period": "2024-03",
+   "store": "MUMBAI",
+   "sku": "Rice",
+   "units": 1260
+  },
+  {
+   "period": "2024-04",
+   "store": "MUMBAI",
+   "sku": "Rice",
+   "units": 1371
+  },
+  {
+   "period": "2024-05",
+   "store": "MUMBAI",
+   "sku": "Rice",
+   "units": 1214
+  },
+  {
+   "period": "2024-06",
+   "store": "MUMBAI",
+   "sku": "Rice",
+   "units": 1217
+  },
+  {
+   "period": "2024-07",
+   "store": "MUMBAI",
+   "sku": "Rice",
+   "units": 1263
+  },
+  {
+   "period": "2024-08",
+   "store": "MUMBAI",
+   "sku": "Rice",
+   "units": 1271
+  },
+  {
+   "period": "2024-09",
+   "store": "MUMBAI",
+   "sku": "Rice",
+   "units": 1321
+  },
+  {
+   "period": "2024-10",
+   "store": "MUMBAI",
+   "sku": "Rice",
+   "units": 1375
+  },
+  {
+   "period": "2024-11",
+   "store": "MUMBAI",
+   "sku": "Rice",
+   "units": 1327
+  },
+  {
+   "period": "2024-12",
+   "store": "MUMBAI",
+   "sku": "Rice",
+   "units": 1319
+  },
+  {
+   "period": "2024-01",
+   "store": "MUMBAI",
+   "sku": "Cooking oil",
+   "units": 907
+  },
+  {
+   "period": "2024-02",
+   "store": "MUMBAI",
+   "sku": "Cooking oil",
+   "units": 952
+  },
+  {
+   "period": "2024-03",
+   "store": "MUMBAI",
+   "sku": "Cooking oil",
+   "units": 958
+  },
+  {
+   "period": "2024-04",
+   "store": "MUMBAI",
+   "sku": "Cooking oil",
+   "units": 928
+  },
+  {
+   "period": "2024-05",
+   "store": "MUMBAI",
+   "sku": "Cooking oil",
+   "units": 933
+  },
+  {
+   "period": "2024-06",
+   "store": "MUMBAI",
+   "sku": "Cooking oil",
+   "units": 903
+  },
+  {
+   "period": "2024-07",
+   "store": "MUMBAI",
+   "sku": "Cooking oil",
+   "units": 951
+  },
+  {
+   "period": "2024-08",
+   "store": "MUMBAI",
+   "sku": "Cooking oil",
+   "units": 933
+  },
+  {
+   "period": "2024-09",
+   "store": "MUMBAI",
+   "sku": "Cooking oil",
+   "units": 920
+  },
+  {
+   "period": "2024-10",
+   "store": "MUMBAI",
+   "sku": "Cooking oil",
+   "units": 1085
+  },
+  {
+   "period": "2024-11",
+   "store": "MUMBAI",
+   "sku": "Cooking oil",
+   "units": 1059
+  },
+  {
+   "period": "2024-12",
+   "store": "MUMBAI",
+   "sku": "Cooking oil",
+   "units": 992
+  },
+  {
+   "period": "2024-01",
+   "store": "MUMBAI",
+   "sku": "Snacks",
+   "units": 498
+  },
+  {
+   "period": "2024-02",
+   "store": "MUMBAI",
+   "sku": "Snacks",
+   "units": 542
+  },
+  {
+   "period": "2024-03",
+   "store": "MUMBAI",
+   "sku": "Snacks",
+   "units": 569
+  },
+  {
+   "period": "2024-04",
+   "store": "MUMBAI",
+   "sku": "Snacks",
+   "units": 493
+  },
+  {
+   "period": "2024-05",
+   "store": "MUMBAI",
+   "sku": "Snacks",
+   "units": 532
+  },
+  {
+   "period": "2024-06",
+   "store": "MUMBAI",
+   "sku": "Snacks",
+   "units": 520
+  },
+  {
+   "period": "2024-07",
+   "store": "MUMBAI",
+   "sku": "Snacks",
+   "units": 548
+  },
+  {
+   "period": "2024-08",
+   "store": "MUMBAI",
+   "sku": "Snacks",
+   "units": 524
+  },
+  {
+   "period": "2024-09",
+   "store": "MUMBAI",
+   "sku": "Snacks",
+   "units": 570
+  },
+  {
+   "period": "2024-10",
+   "store": "MUMBAI",
+   "sku": "Snacks",
+   "units": 712
+  },
+  {
+   "period": "2024-11",
+   "store": "MUMBAI",
+   "sku": "Snacks",
+   "units": 709
+  },
+  {
+   "period": "2024-12",
+   "store": "MUMBAI",
+   "sku": "Snacks",
+   "units": 550
+  },
+  {
+   "period": "2024-01",
+   "store": "NAGPUR",
+   "sku": "Rice",
+   "units": 371
+  },
+  {
+   "period": "2024-02",
+   "store": "NAGPUR",
+   "sku": "Rice",
+   "units": 368
+  },
+  {
+   "period": "2024-03",
+   "store": "NAGPUR",
+   "sku": "Rice",
+   "units": 379
+  },
+  {
+   "period": "2024-04",
+   "store": "NAGPUR",
+   "sku": "Rice",
+   "units": 379
+  },
+  {
+   "period": "2024-05",
+   "store": "NAGPUR",
+   "sku": "Rice",
+   "units": 391
+  },
+  {
+   "period": "2024-06",
+   "store": "NAGPUR",
+   "sku": "Rice",
+   "units": 383
+  },
+  {
+   "period": "2024-07",
+   "store": "NAGPUR",
+   "sku": "Rice",
+   "units": 403
+  },
+  {
+   "period": "2024-08",
+   "store": "NAGPUR",
+   "sku": "Rice",
+   "units": 427
+  },
+  {
+   "period": "2024-09",
+   "store": "NAGPUR",
+   "sku": "Rice",
+   "units": 403
+  },
+  {
+   "period": "2024-10",
+   "store": "NAGPUR",
+   "sku": "Rice",
+   "units": 452
+  },
+  {
+   "period": "2024-11",
+   "store": "NAGPUR",
+   "sku": "Rice",
+   "units": 435
+  },
+  {
+   "period": "2024-12",
+   "store": "NAGPUR",
+   "sku": "Rice",
+   "units": 398
+  },
+  {
+   "period": "2024-01",
+   "store": "NAGPUR",
+   "sku": "Cooking oil",
+   "units": 266
+  },
+  {
+   "period": "2024-02",
+   "store": "NAGPUR",
+   "sku": "Cooking oil",
+   "units": 273
+  },
+  {
+   "period": "2024-03",
+   "store": "NAGPUR",
+   "sku": "Cooking oil",
+   "units": 297
+  },
+  {
+   "period": "2024-04",
+   "store": "NAGPUR",
+   "sku": "Cooking oil",
+   "units": 314
+  },
+  {
+   "period": "2024-05",
+   "store": "NAGPUR",
+   "sku": "Cooking oil",
+   "units": 295
+  },
+  {
+   "period": "2024-06",
+   "store": "NAGPUR",
+   "sku": "Cooking oil",
+   "units": 305
+  },
+  {
+   "period": "2024-07",
+   "store": "NAGPUR",
+   "sku": "Cooking oil",
+   "units": 292
+  },
+  {
+   "period": "2024-08",
+   "store": "NAGPUR",
+   "sku": "Cooking oil",
+   "units": 272
+  },
+  {
+   "period": "2024-09",
+   "store": "NAGPUR",
+   "sku": "Cooking oil",
+   "units": 276
+  },
+  {
+   "period": "2024-10",
+   "store": "NAGPUR",
+   "sku": "Cooking oil",
+   "units": 356
+  },
+  {
+   "period": "2024-11",
+   "store": "NAGPUR",
+   "sku": "Cooking oil",
+   "units": 339
+  },
+  {
+   "period": "2024-12",
+   "store": "NAGPUR",
+   "sku": "Cooking oil",
+   "units": 292
+  },
+  {
+   "period": "2024-01",
+   "store": "NAGPUR",
+   "sku": "Snacks",
+   "units": 162
+  },
+  {
+   "period": "2024-02",
+   "store": "NAGPUR",
+   "sku": "Snacks",
+   "units": 177
+  },
+  {
+   "period": "2024-03",
+   "store": "NAGPUR",
+   "sku": "Snacks",
+   "units": 189
+  },
+  {
+   "period": "2024-04",
+   "store": "NAGPUR",
+   "sku": "Snacks",
+   "units": 157
+  },
+  {
+   "period": "2024-05",
+   "store": "NAGPUR",
+   "sku": "Snacks",
+   "units": 169
+  },
+  {
+   "period": "2024-06",
+   "store": "NAGPUR",
+   "sku": "Snacks",
+   "units": 169
+  },
+  {
+   "period": "2024-07",
+   "store": "NAGPUR",
+   "sku": "Snacks",
+   "units": 170
+  },
+  {
+   "period": "2024-08",
+   "store": "NAGPUR",
+   "sku": "Snacks",
+   "units": 169
+  },
+  {
+   "period": "2024-09",
+   "store": "NAGPUR",
+   "sku": "Snacks",
+   "units": 165
+  },
+  {
+   "period": "2024-10",
+   "store": "NAGPUR",
+   "sku": "Snacks",
+   "units": 238
+  },
+  {
+   "period": "2024-11",
+   "store": "NAGPUR",
+   "sku": "Snacks",
+   "units": 214
+  },
+  {
+   "period": "2024-12",
+   "store": "NAGPUR",
+   "sku": "Snacks",
+   "units": 175
+  },
+  {
+   "period": "2024-01",
+   "store": "NASHIK",
+   "sku": "Rice",
+   "units": 318
+  },
+  {
+   "period": "2024-02",
+   "store": "NASHIK",
+   "sku": "Rice",
+   "units": 335
+  },
+  {
+   "period": "2024-03",
+   "store": "NASHIK",
+   "sku": "Rice",
+   "units": 319
+  },
+  {
+   "period": "2024-04",
+   "store": "NASHIK",
+   "sku": "Rice",
+   "units": 296
+  },
+  {
+   "period": "2024-05",
+   "store": "NASHIK",
+   "sku": "Rice",
+   "units": 323
+  },
+  {
+   "period": "2024-06",
+   "store": "NASHIK",
+   "sku": "Rice",
+   "units": 356
+  },
+  {
+   "period": "2024-07",
+   "store": "NASHIK",
+   "sku": "Rice",
+   "units": 338
+  },
+  {
+   "period": "2024-08",
+   "store": "NASHIK",
+   "sku": "Rice",
+   "units": 333
+  },
+  {
+   "period": "2024-09",
+   "store": "NASHIK",
+   "sku": "Rice",
+   "units": 348
+  },
+  {
+   "period": "2024-10",
+   "store": "NASHIK",
+   "sku": "Rice",
+   "units": 367
+  },
+  {
+   "period": "2024-11",
+   "store": "NASHIK",
+   "sku": "Rice",
+   "units": 364
+  },
+  {
+   "period": "2024-12",
+   "store": "NASHIK",
+   "sku": "Rice",
+   "units": 338
+  },
+  {
+   "period": "2024-01",
+   "store": "NASHIK",
+   "sku": "Cooking oil",
+   "units": 243
+  },
+  {
+   "period": "2024-02",
+   "store": "NASHIK",
+   "sku": "Cooking oil",
+   "units": 240
+  },
+  {
+   "period": "2024-03",
+   "store": "NASHIK",
+   "sku": "Cooking oil",
+   "units": 271
+  },
+  {
+   "period": "2024-04",
+   "store": "NASHIK",
+   "sku": "Cooking oil",
+   "units": 241
+  },
+  {
+   "period": "2024-05",
+   "store": "NASHIK",
+   "sku": "Cooking oil",
+   "units": 238
+  },
+  {
+   "period": "2024-06",
+   "store": "NASHIK",
+   "sku": "Cooking oil",
+   "units": 245
+  },
+  {
+   "period": "2024-07",
+   "store": "NASHIK",
+   "sku": "Cooking oil",
+   "units": 234
+  },
+  {
+   "period": "2024-08",
+   "store": "NASHIK",
+   "sku": "Cooking oil",
+   "units": 252
+  },
+  {
+   "period": "2024-09",
+   "store": "NASHIK",
+   "sku": "Cooking oil",
+   "units": 248
+  },
+  {
+   "period": "2024-10",
+   "store": "NASHIK",
+   "sku": "Cooking oil",
+   "units": 289
+  },
+  {
+   "period": "2024-11",
+   "store": "NASHIK",
+   "sku": "Cooking oil",
+   "units": 285
+  },
+  {
+   "period": "2024-12",
+   "store": "NASHIK",
+   "sku": "Cooking oil",
+   "units": 245
+  },
+  {
+   "period": "2024-01",
+   "store": "NASHIK",
+   "sku": "Snacks",
+   "units": 139
+  },
+  {
+   "period": "2024-02",
+   "store": "NASHIK",
+   "sku": "Snacks",
+   "units": 140
+  },
+  {
+   "period": "2024-03",
+   "store": "NASHIK",
+   "sku": "Snacks",
+   "units": 142
+  },
+  {
+   "period": "2024-04",
+   "store": "NASHIK",
+   "sku": "Snacks",
+   "units": 127
+  },
+  {
+   "period": "2024-05",
+   "store": "NASHIK",
+   "sku": "Snacks",
+   "units": 138
+  },
+  {
+   "period": "2024-06",
+   "store": "NASHIK",
+   "sku": "Snacks",
+   "units": 140
+  },
+  {
+   "period": "2024-07",
+   "store": "NASHIK",
+   "sku": "Snacks",
+   "units": 140
+  },
+  {
+   "period": "2024-08",
+   "store": "NASHIK",
+   "sku": "Snacks",
+   "units": 145
+  },
+  {
+   "period": "2024-09",
+   "store": "NASHIK",
+   "sku": "Snacks",
+   "units": 144
+  },
+  {
+   "period": "2024-10",
+   "store": "NASHIK",
+   "sku": "Snacks",
+   "units": 184
+  },
+  {
+   "period": "2024-11",
+   "store": "NASHIK",
+   "sku": "Snacks",
+   "units": 179
+  },
+  {
+   "period": "2024-12",
+   "store": "NASHIK",
+   "sku": "Snacks",
+   "units": 148
+  }
+ ]
+}
