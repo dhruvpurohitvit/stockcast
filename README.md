@@ -76,6 +76,8 @@ Real retail sales. Average over four 12-month forecasts, for 2015 to 2018. Lower
 | Same month last year | 1.271 | 4.54% | -3.34% |
 | Same month last year, scaled by growth | 1.341 | 3.81% | 0.82% |
 
+**How to read the 36%.** It compares 2.89% with 4.54%, the error of repeating last year. Sales grow most years, so that is an easy target. Against last year scaled by growth, a harder one, the forecast still has 24% less error.
+
 WAPE is total error divided by total sales. MASE divides each error by that market's usual yearly change, so small markets count too.
 
 **It does not always win.** On the medicine data, the forecast had 17.5% less error, but when a shortage costs 9 times more than extra stock, its orders cost 7.8% more than orders based on last year. That dataset has only one test year.
